@@ -12,3 +12,8 @@ models/ebm_samples
 models/diffusion_samples
 *.ipynb
 *.html
+
+.hf-cache/
+runs/
+models/gpt2_base/
+reports/

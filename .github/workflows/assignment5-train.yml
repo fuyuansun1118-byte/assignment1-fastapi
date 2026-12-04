@@ -1,0 +1,53 @@
+name: Assignment 5 GPT-2 QA and RL training
+on:
+  push:
+    branches: [assignment5-rl-format]
+    paths:
+      - '.github/workflows/assignment5-train.yml'
+      - 'rlqa/**'
+      - 'train_llm.py'
+      - 'finalize_llm.py'
+      - 'prepare_llm.py'
+      - 'requirements-training.txt'
+      - 'models/llm_base_manifest.json'
+  workflow_dispatch:
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      HF_HOME: ${{ github.workspace }}/.hf-cache
+      HF_HUB_DISABLE_XET: '1'
+      HF_HUB_DOWNLOAD_TIMEOUT: '120'
+      HF_HUB_ETAG_TIMEOUT: '60'
+      TOKENIZERS_PARALLELISM: 'false'
+      OMP_NUM_THREADS: '4'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-training.txt
+      - run: python -m pytest tests/test_rlqa.py -q
+      - run: python prepare_llm.py --base-dir models/gpt2_base
+      - run: python train_llm.py sft --base-dir models/gpt2_base --run-dir runs/assignment5 --steps 256
+      - run: python train_llm.py rl --base-dir models/gpt2_base --run-dir runs/assignment5 --steps 200
+      - run: python finalize_llm.py --run-dir runs/assignment5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: assignment5-trained-adapters
+          path: |
+            models/llm_sft
+            models/llm_rl
+            models/llm_metadata.json
+            reports/llm
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: assignment5-training-progress
+          path: |
+            runs/assignment5/sft_config.json
+            runs/assignment5/sft_history.json
+            runs/assignment5/rl_history.json
+            runs/assignment5/evaluation_before.json
+            runs/assignment5/evaluation_after.json

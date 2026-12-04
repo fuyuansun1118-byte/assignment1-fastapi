@@ -7,6 +7,8 @@ from app.cnn import load_classifier
 from app.gan_api import router as gan_router, load_generator
 from app.cifar_generation_api import router as cifar_router, load_cifar_generator
 import torch
+from rlqa.service import LLMService
+from app.llm_api import router as llm_router
 from app.image_api import router
 from typing import Annotated
 
@@ -38,13 +40,16 @@ async def lifespan(app: FastAPI):
     for kind in ['ebm','diffusion']:
         path = Path(os.environ.get(f'{kind.upper()}_MODEL_PATH', f'models/cifar10_{kind}.pt'))
         setattr(app.state, kind, load_cifar_generator(path, kind) if path.exists() else None)
+    llm_root = Path(os.environ.get('LLM_MODEL_DIR', 'models'))
+    metadata = llm_root / 'llm_metadata.json'
+    app.state.llm = LLMService(llm_root/'gpt2_base', llm_root/'llm_sft', llm_root/'llm_rl', metadata) if metadata.exists() else None
     yield
     del app.state.nlp
 
 
 app = FastAPI(
-    title="Assignments 1-4: Text and Image Models",
-    version="4.0.0",
+    title="Assignments 1-5: Text, Images and RL QA",
+    version="5.0.0",
     description="Bigram text generation, spaCy word embeddings and a trained CIFAR-10 CNN classifier, MNIST GAN, CIFAR-10 EBM and diffusion image generation.",
     lifespan=lifespan,
 )
@@ -80,7 +85,8 @@ def health():
             "classifier_ready": app.state.classifier is not None,
             "gan_ready": app.state.gan is not None,
             "ebm_ready": app.state.ebm is not None,
-            "diffusion_ready": app.state.diffusion is not None}
+            "diffusion_ready": app.state.diffusion is not None,
+            "llm_ready": app.state.llm is not None}
 
 
 @app.post("/generate")
@@ -102,3 +108,5 @@ app.include_router(router)
 app.include_router(gan_router)
 
 app.include_router(cifar_router)
+
+app.include_router(llm_router)

@@ -1,0 +1,63 @@
+{
+  "states": {
+    "1": [
+      [
+        "I"
+      ],
+      [
+        "like"
+      ],
+      [
+        "pizza"
+      ]
+    ],
+    "2": [
+      [
+        "I",
+        "I"
+      ],
+      [
+        "I",
+        "like"
+      ],
+      [
+        "I",
+        "pizza"
+      ],
+      [
+        "like",
+        "I"
+      ],
+      [
+        "like",
+        "like"
+      ],
+      [
+        "like",
+        "pizza"
+      ],
+      [
+        "pizza",
+        "I"
+      ],
+      [
+        "pizza",
+        "like"
+      ],
+      [
+        "pizza",
+        "pizza"
+      ]
+    ]
+  },
+  "terminal_count": 27,
+  "rewarding_terminal_count": 1,
+  "values": {
+    "[]": "10/27",
+    "['I']": "10/9",
+    "['I', 'like']": "10/3",
+    "['I', 'pizza']": "0"
+  },
+  "Q_updated": "3/2",
+  "Q_updated_decimal": 1.5
+}
