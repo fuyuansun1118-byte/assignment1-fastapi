@@ -1,0 +1,63 @@
+{
+  "runtime": "docker",
+  "health": {
+    "status": "ok",
+    "model": "en_core_web_lg",
+    "classifier_ready": true,
+    "gan_ready": true,
+    "ebm_ready": true,
+    "diffusion_ready": true,
+    "llm_ready": true
+  },
+  "responses": {
+    "sft": {
+      "generated_text": " Paris",
+      "format_valid": false,
+      "answer": null,
+      "adapter": "sft",
+      "format_description": "One nonempty answer enclosed in a single pair of double quotation marks."
+    },
+    "rl": {
+      "generated_text": " \"Paris\"",
+      "format_valid": true,
+      "answer": "Paris",
+      "adapter": "rl",
+      "format_description": "One nonempty answer enclosed in a single pair of double quotation marks."
+    }
+  },
+  "info": {
+    "ready": true,
+    "base_model": "openai-community/gpt2",
+    "format": "One nonempty answer enclosed in a single pair of double quotation marks.",
+    "post_training": "REINFORCE",
+    "adapters": [
+      "sft",
+      "rl"
+    ],
+    "evaluation": {
+      "before": {
+        "adapter": "sft",
+        "examples": 32,
+        "decoding": "greedy, no top-k/p filtering or format constraints",
+        "format_valid_count": 1,
+        "format_rate": 0.03125,
+        "starts_quote_rate": 0.03125,
+        "ends_quote_rate": 0.03125,
+        "answer_token_f1": 0.48266369047619045
+      },
+      "after": {
+        "adapter": "rl",
+        "examples": 32,
+        "decoding": "greedy, no top-k/p filtering or format constraints",
+        "format_valid_count": 27,
+        "format_rate": 0.84375,
+        "starts_quote_rate": 0.84375,
+        "ends_quote_rate": 0.84375,
+        "answer_token_f1": 0.3713530722151412
+      }
+    }
+  },
+  "same_request_reproducible": true,
+  "invalid_request_status": 422,
+  "workflow_url": "https://github.com/fuyuansun1118-byte/assignment1-fastapi/actions/runs/47603350195"
+}

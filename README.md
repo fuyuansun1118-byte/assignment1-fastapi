@@ -125,3 +125,16 @@ Training provenance: https://github.com/fuyuansun1118-byte/assignment1-fastapi/a
 To reproduce the final RL stage from the shipped SFT adapter and frozen data, run
 `python retry_rl.py` then `python finalize_llm.py --run-dir runs/assignment5-retry`.
 The first SFT reconstruction command above is optional for rebuilding SFT.
+
+## Verified deliverables
+
+`Assignment5.ipynb` has 14 executed code cells and no error outputs;
+`Assignment5.html` embeds the results and training plot. Full regression testing
+passed 37 tests. A real Docker build/start and HTTP checks passed, including
+both adapters, repeatability, readiness and invalid-input handling. The Paris
+example returned raw ` Paris` before RL and raw ` "Paris"` after RL.
+Evidence: `Assignment5_Test_Results.txt` and `Assignment5_Docker_Verification.json`.
+Verification run: https://github.com/fuyuansun1118-byte/assignment1-fastapi/actions/runs/47603350195
+
+Submit the notebook and HTML together with the branch URL. The complete ZIP
+also contains the deployable source, adapter weights and theory derivations.

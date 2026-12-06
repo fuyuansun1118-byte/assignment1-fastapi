@@ -1,0 +1,10 @@
+Assignment 5 — Reinforcement Learning Post-Training
+
+GitHub: https://github.com/fuyuansun1118-byte/assignment1-fastapi/tree/assignment5-rl-format
+
+Reconstructed the Module 9 SQuAD QA model using pretrained GPT-2 and LoRA, then post-trained a separate adapter with REINFORCE to produce a nonempty answer enclosed in double quotation marks. The raw API output is not wrapped or repaired. On an identical fresh 32-example validation subset, strict-format compliance increased from 1/32 (3.13%) to 27/32 (84.38%), while answer token F1 decreased from 48.27% to 37.14%; both outcomes and the failed initial attempt are documented. The application includes FastAPI endpoints, Docker deployment, actual adapter weights, reproducible training code, and complete theory derivations.
+
+Training: https://github.com/fuyuansun1118-byte/assignment1-fastapi/actions/runs/47602220337
+Verification: https://github.com/fuyuansun1118-byte/assignment1-fastapi/actions/runs/47603350195
+
+Attachments: Assignment5.ipynb and Assignment5.html (executed code, recorded results, and theory). The deployable source and adapters are in the GitHub branch and Assignment5_Complete.zip.
