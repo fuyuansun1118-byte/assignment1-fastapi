@@ -1,0 +1,499 @@
+{
+  "summary": {
+    "adapter": "sft",
+    "examples": 32,
+    "decoding": "greedy, no top-k/p filtering or format constraints",
+    "format_valid_count": 0,
+    "format_rate": 0.0,
+    "starts_quote_rate": 0.0,
+    "ends_quote_rate": 0.0,
+    "answer_token_f1": 0.4213068181818182
+  },
+  "examples": [
+    {
+      "id": "56dde0379a695914005b9636",
+      "question": "What is the original meaning of the word Norman?",
+      "context": "The English name \"Normans\" comes from the French words Normans/Normanz, plural of Normant, modern French normand, which is itself borrowed from Old Low Franconian Nortmann \"Northman\" or directly from Old Norse Nor\u00f0ma\u00f0r, Latinized variously as Nortmannus, Normannus, or Nordmannus (recorded in Medieval Latin, 9th century) to mean \"Norseman, Viking\".",
+      "references": [
+        "Viking",
+        "Norseman, Viking",
+        "Norseman, Viking"
+      ],
+      "raw_output": " Old Low Franconian Nortmann",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "5737a9afc3c5551400e51f64",
+      "question": "What is the law of thermodynamics associated with closed system heat exchange?",
+      "context": "The connection between macroscopic nonconservative forces and microscopic conservative forces is described by detailed treatment with statistical mechanics. In macroscopic closed systems, nonconservative forces act to change the internal energies of the system, and are often associated with the transfer of heat. According to the Second law of thermodynamics, nonconservative forces necessarily result in energy transformations within closed systems from ordered to more random conditions as entropy increases.",
+      "references": [
+        "Second",
+        "Second law of thermodynamics",
+        "Second law",
+        "Second"
+      ],
+      "raw_output": " entropy",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "57291f153f37b31900478046",
+      "question": "How much does petroleum account for of the national import bill?",
+      "context": "Kenya has proven deposits of oil in Turkana and the commercial viability was just discovered. Tullow Oil estimates Kenya's oil reserves to be around 10 billion barrels. Exploration is still continuing to determine if there are more reserves. Kenya currently imports all crude petroleum requirements. Kenya, east Africa's largest economy, has no strategic reserves and relies solely on oil marketers' 21-day oil reserves required under industry regulations. Petroleum accounts for 20% to 25% of the national import bill.",
+      "references": [
+        "r 20% to 25%",
+        "20% to 25%",
+        "20% to 25%"
+      ],
+      "raw_output": " 10 billion barrels",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "56d723ad0d65d214001983b5",
+      "question": "Who is the play-by-play announcer for the game?",
+      "context": "Westwood One will carry the game throughout North America, with Kevin Harlan as play-by-play announcer, Boomer Esiason and Dan Fouts as color analysts, and James Lofton and Mark Malone as sideline reporters. Jim Gray will anchor the pre-game and halftime coverage.",
+      "references": [
+        "Kevin Harlan",
+        "Kevin Harlan",
+        "Kevin Harlan"
+      ],
+      "raw_output": " Boomer Esiason and Dan Fouts",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "57273d8bf1498d1400e8f4fe",
+      "question": "What are the three sectors of construction?",
+      "context": "In general, there are three sectors of construction: buildings, infrastructure and industrial. Building construction is usually further divided into residential and non-residential (commercial/institutional). Infrastructure is often called heavy/highway, heavy civil or heavy engineering. It includes large public works, dams, bridges, highways, water/wastewater and utility distribution. Industrial includes refineries, process chemical, power generation, mills and manufacturing plants. There are other ways to break the industry into sectors or markets.",
+      "references": [
+        "buildings, infrastructure and industrial",
+        "buildings, infrastructure and industrial",
+        "buildings, infrastructure and industrial"
+      ],
+      "raw_output": " buildings, infrastructure and industrial",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56beb97c3aeaaa14008c92dc",
+      "question": "What team did Rivera play for in Super Bowl XX?",
+      "context": "With Rivera having been a linebacker with the Chicago Bears in Super Bowl XX, and Kubiak replacing Elway at the end of the Broncos' defeats in Super Bowls XXI and XXIV, this will be the first Super Bowl in which both head coaches played in the game themselves.",
+      "references": [
+        "Chicago Bears",
+        "the Chicago Bears",
+        "Bears"
+      ],
+      "raw_output": " Broncos",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "56e0b94b7aa994140058e6b7",
+      "question": "When was Nikola Tesla born?",
+      "context": "Nikola Tesla (Serbian Cyrillic: \u041d\u0438\u043a\u043e\u043b\u0430 \u0422\u0435\u0441\u043b\u0430; 10 July 1856 \u2013 7 January 1943) was a Serbian American inventor, electrical engineer, mechanical engineer, physicist, and futurist best known for his contributions to the design of the modern alternating current (AC) electricity supply system.",
+      "references": [
+        "1856",
+        "10 July 1856",
+        "1856"
+      ],
+      "raw_output": " 7 January 1943",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "5728f7774b864d1900165130",
+      "question": "What molecules are recognized as foreign by the immune system?",
+      "context": "Both innate and adaptive immunity depend on the ability of the immune system to distinguish between self and non-self molecules. In immunology, self molecules are those components of an organism's body that can be distinguished from foreign substances by the immune system. Conversely, non-self molecules are those recognized as foreign molecules. One class of non-self molecules are called antigens (short for antibody generators) and are defined as substances that bind to specific immune receptors and elicit an immune response.",
+      "references": [
+        "non-self molecules",
+        "non-self",
+        "non-self molecules"
+      ],
+      "raw_output": " self",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "56e768ce37bdd419002c3f67",
+      "question": "Where has there been very well-known cases of teacher misconduct?",
+      "context": "In the United States especially, several high-profile cases such as Debra LaFave, Pamela Rogers, and Mary Kay Letourneau have caused increased scrutiny on teacher misconduct.",
+      "references": [
+        "United States",
+        "United States",
+        "United States"
+      ],
+      "raw_output": " in the United States",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.8
+    },
+    {
+      "id": "56e1b754cd28a01900c67abc",
+      "question": "Time and space are both examples of what type of resource?",
+      "context": "Analogous definitions can be made for space requirements. Although time and space are the most well-known complexity resources, any complexity measure can be viewed as a computational resource. Complexity measures are very generally defined by the Blum complexity axioms. Other complexity measures used in complexity theory include communication complexity, circuit complexity, and decision tree complexity.",
+      "references": [
+        "complexity resources",
+        "complexity resources",
+        "complexity"
+      ],
+      "raw_output": " computational",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "56d2051ce7d4791d00902609",
+      "question": "How much money did a 1/2 minute commercial cost?",
+      "context": "CBS broadcast Super Bowl 50 in the U.S., and charged an average of $5 million for a 30-second commercial during the game. The Super Bowl 50 halftime show was headlined by the British rock group Coldplay with special guest performers Beyonc\u00e9 and Bruno Mars, who headlined the Super Bowl XLVII and Super Bowl XLVIII halftime shows, respectively. It was the third-most watched U.S. broadcast ever.",
+      "references": [
+        "$5 million",
+        "$5 million",
+        "$5 million"
+      ],
+      "raw_output": " $5 million",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56de52614396321400ee27fc",
+      "question": "What monastery did the Saint-Evroul monks establish in Italy?",
+      "context": "At Saint Evroul, a tradition of singing had developed and the choir achieved fame in Normandy. Under the Norman abbot Robert de Grantmesnil, several monks of Saint-Evroul fled to southern Italy, where they were patronised by Robert Guiscard and established a Latin monastery at Sant'Eufemia. There they continued the tradition of singing.",
+      "references": [
+        "Latin monastery at Sant'Eufemia.",
+        "a Latin monastery at Sant'Eufemia",
+        "Sant'Eufemia"
+      ],
+      "raw_output": " Sant'Eufemia",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56e76b8337bdd419002c3f80",
+      "question": "Where was the 2000 study conducted?",
+      "context": "A 2000 study found that 42% of UK teachers experienced occupational stress, twice the figure for the average profession. A 2012 study found that teachers experienced double the rate of anxiety, depression, and stress than average workers.",
+      "references": [
+        "UK",
+        "UK",
+        "UK"
+      ],
+      "raw_output": " UK",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56e76c6a00c9c71400d77111",
+      "question": "What might offering bonuses help reduce?",
+      "context": "There are several ways to mitigate the occupational hazards of teaching. Organizational interventions, like changing teachers' schedules, providing support networks and mentoring, changing the work environment, and offering promotions and bonuses, may be effective in helping to reduce occupational stress among teachers. Individual-level interventions, including stress-management training and counseling, are also used to relieve occupational stress among teachers.",
+      "references": [
+        "occupational stress among teachers",
+        "occupational stress",
+        "occupational stress"
+      ],
+      "raw_output": " stress-management training and counseling",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "5730a40f396df91900096235",
+      "question": "When was the British East India Company established?",
+      "context": "Britain's imperialist ambitions can be seen as early as the sixteenth century. In 1599 the British East India Company was established and was chartered by Queen Elizabeth in the following year. With the establishment of trading posts in India, the British were able to maintain strength relative to others empires such as the Portuguese who already had set up trading posts in India. In 1767 political activity caused exploitation of the East India Company causing the plundering of the local economy, almost bringing the company into bankruptcy.",
+      "references": [
+        "1599",
+        "1599",
+        "1599",
+        "1599",
+        "1599"
+      ],
+      "raw_output": " the sixteenth century",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "56d70d240d65d21400198328",
+      "question": "Where did the Broncos practice for the Super Bowl?",
+      "context": "The Panthers used the San Jose State practice facility and stayed at the San Jose Marriott. The Broncos practiced at Stanford University and stayed at the Santa Clara Marriott.",
+      "references": [
+        "Stanford University",
+        "at Stanford University",
+        "Stanford"
+      ],
+      "raw_output": " Stanford University",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56e1b169cd28a01900c67a72",
+      "question": "What is an example of a machine model that deviates from a generally accepted multi-tape Turing machine?",
+      "context": "Many machine models different from the standard multi-tape Turing machines have been proposed in the literature, for example random access machines. Perhaps surprisingly, each of these models can be converted to another without providing any extra computational power. The time and memory consumption of these alternate models may vary. What all these models have in common is that the machines operate deterministically.",
+      "references": [
+        "random access machines",
+        "random access machines",
+        "random access machines"
+      ],
+      "raw_output": " random access machines",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56dfaa047aa994140058dfc1",
+      "question": "what did tesla do at his old school in 1879?",
+      "context": "On 24 March 1879, Tesla was returned to Gospi\u0107 under police guard for not having a residence permit. On 17 April 1879, Milutin Tesla died at the age of 60 after contracting an unspecified illness (although some sources say that he died of a stroke). During that year, Tesla taught a large class of students in his old school, Higher Real Gymnasium, in Gospi\u0107.",
+      "references": [
+        "taught",
+        "Higher Real Gymnasium",
+        "taught a large class of students"
+      ],
+      "raw_output": " teach students in his old school",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.1818181818181818
+    },
+    {
+      "id": "56beae423aeaaa14008c91f4",
+      "question": "How many times was Cam Newton sacked?",
+      "context": "The Broncos took an early lead in Super Bowl 50 and never trailed. Newton was limited by Denver's defense, which sacked him seven times and forced him into three turnovers, including a fumble which they recovered for a touchdown. Denver linebacker Von Miller was named Super Bowl MVP, recording five solo tackles, 2\u00bd sacks, and two forced fumbles.",
+      "references": [
+        "seven",
+        "seven",
+        "seven"
+      ],
+      "raw_output": " seven",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56f7e9caaef2371900625c5a",
+      "question": "In what year did Luther get his degree?",
+      "context": "In 1501, at the age of 19, he entered the University of Erfurt, which he later described as a beerhouse and whorehouse. He was made to wake at four every morning for what has been described as \"a day of rote learning and often wearying spiritual exercises.\" He received his master's degree in 1505.",
+      "references": [
+        "1505",
+        "1505",
+        "1505"
+      ],
+      "raw_output": " 1501",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "56d6edd00d65d21400198250",
+      "question": "Who is the commissioner of the NFL?",
+      "context": "In early 2012, NFL Commissioner Roger Goodell stated that the league planned to make the 50th Super Bowl \"spectacular\" and that it would be \"an important game for us as a league\".",
+      "references": [
+        "Roger Goodell",
+        "Roger Goodell",
+        "Goodell"
+      ],
+      "raw_output": " Roger Goodell",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56bf23363aeaaa14008c9532",
+      "question": "What year did a Super Bowl play in the bay area around San Francisco, prior to Super Bowl 50?",
+      "context": "On May 21, 2013, NFL owners at their spring meetings in Boston voted and awarded the game to Levi's Stadium. The $1.2 billion stadium opened in 2014. It is the first Super Bowl held in the San Francisco Bay Area since Super Bowl XIX in 1985, and the first in California since Super Bowl XXXVII took place in San Diego in 2003.",
+      "references": [
+        "1985",
+        "1985",
+        "1985"
+      ],
+      "raw_output": " 2013",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "56beb86b3aeaaa14008c92be",
+      "question": "Who previously held the record for being the oldest quarterback to play in a Super Bowl?",
+      "context": "Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in a Super Bowl at age 39. The past record was held by John Elway, who led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive Vice President of Football Operations and General Manager.",
+      "references": [
+        "John Elway",
+        "John Elway",
+        "Elway",
+        "Elway"
+      ],
+      "raw_output": " Peyton Manning",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "56dfb0c8231d4119001abc84",
+      "question": "Where was the Continental Edison Company located? ",
+      "context": "In 1882, Tesla began working for the Continental Edison Company in France, designing and making improvements to electrical equipment. In June 1884, he relocated to New York City:57\u201360 where he was hired by Thomas Edison to work at his Edison Machine Works on Manhattan's lower east side. Tesla's work for Edison began with simple electrical engineering and quickly progressed to solving more difficult problems.",
+      "references": [
+        "France",
+        "in France",
+        "France"
+      ],
+      "raw_output": " New York City",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "5705e99452bb891400689689",
+      "question": "What country are all the counties in?",
+      "context": "Its counties of Los Angeles, Orange, San Diego, San Bernardino, and Riverside are the five most populous in the state and all are in the top 15 most populous counties in the United States.",
+      "references": [
+        "United States",
+        "the United States",
+        "Los Angeles"
+      ],
+      "raw_output": " United States",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56f845dba6d7ea1400e1751c",
+      "question": "What is the prophecy in Daniel that interested Luther?",
+      "context": "In 1521 Luther dealt largely with prophecy, in which he broadened the foundations of the Reformation placing them on prophetic faith. His main interest was centered on the prophecy of the Little Horn in Daniel 8:9\u201312, 23\u201325. The antichrist of 2 Thessalonians 2 was identified as the power of the Papacy. So too was the Little Horn of Daniel 7, coming up among the divisions of Rome, explicitly applied.",
+      "references": [
+        "the Little Horn",
+        "Little Horn",
+        "Little Horn"
+      ],
+      "raw_output": " prophecy of the Little Horn of Daniel",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.5
+    },
+    {
+      "id": "5728510f4b864d1900164936",
+      "question": "Who is the university accredited by?",
+      "context": "The academic bodies of the University of Chicago consist of the College, four divisions of graduate research and seven professional schools. The university also contains a library system, the University of Chicago Press, the University of Chicago Laboratory Schools, and the University of Chicago Medical Center, and holds ties with a number of independent academic institutions, including Fermilab, Argonne National Laboratory, and the Marine Biological Laboratory. The university is accredited by The Higher Learning Commission.",
+      "references": [
+        "The Higher Learning Commission",
+        "The Higher Learning Commission",
+        "The Higher Learning Commission"
+      ],
+      "raw_output": " Fermilab",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "56e10d2dcd28a01900c674d9",
+      "question": "How much energy loss did he expect would occur?",
+      "context": "In 1935, in an annual birthday celebration interview, Tesla announced a method of transmitting mechanical energy with minimal loss over any terrestrial distance, a related new means of communication, and a method of accurately determining the location of underground mineral deposits.",
+      "references": [
+        "minimal",
+        "minimal",
+        "minimal"
+      ],
+      "raw_output": " minimal",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56beb86b3aeaaa14008c92c0",
+      "question": "What role does John Elway currently have in the Broncos franchise?",
+      "context": "Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in a Super Bowl at age 39. The past record was held by John Elway, who led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive Vice President of Football Operations and General Manager.",
+      "references": [
+        "Executive Vice President of Football Operations and General Manager",
+        "Executive Vice President of Football Operations and General Manager",
+        "Executive Vice President of Football Operations and General Manager.",
+        "Executive Vice President of Football Operations and General Manager."
+      ],
+      "raw_output": " Executive Vice President of Football Operations and General Manager",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56f86d30a6d7ea1400e17607",
+      "question": "What group did Luther want to understand his works?",
+      "context": "Luther's translation used the variant of German spoken at the Saxon chancellery, intelligible to both northern and southern Germans. He intended his vigorous, direct language to make the Bible accessible to everyday Germans, \"for we are removing impediments and difficulties so that other people may read it without hindrance.\"",
+      "references": [
+        "everyday Germans",
+        "everyday Germans",
+        "everyday Germans"
+      ],
+      "raw_output": " northern and southern Germans",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.3333333333333333
+    },
+    {
+      "id": "57060cc352bb89140068980e",
+      "question": "Downtown Burbank is an example of what kind of district?",
+      "context": "Within the Los Angeles Area are the major business districts of Downtown Burbank, Downtown Santa Monica, Downtown Glendale and Downtown Long Beach. Los Angeles itself has many business districts including the Downtown Los Angeles central business district as well as those lining the Wilshire Boulevard Miracle Mile including Century City, Westwood and Warner Center in the San Fernando Valley.",
+      "references": [
+        "business",
+        "major business districts",
+        "major business"
+      ],
+      "raw_output": " business district",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.6666666666666666
+    },
+    {
+      "id": "5705fec152bb89140068977c",
+      "question": "What magnitude was the 1994 Northridge earthquake?",
+      "context": "Each year, the southern California area has about 10,000 earthquakes. Nearly all of them are so small that they are not felt. Only several hundred are greater than magnitude 3.0, and only about 15\u201320 are greater than magnitude 4.0. The magnitude 6.7 1994 Northridge earthquake was particularly destructive, causing a substantial number of deaths, injuries, and structural collapses. It caused the most property damage of any earthquake in U.S. history, estimated at over $20 billion.",
+      "references": [
+        "6.7",
+        "6.7",
+        "6.7"
+      ],
+      "raw_output": " magnitude 3.0",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.0
+    }
+  ]
+}

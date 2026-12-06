@@ -1,0 +1,1026 @@
+[
+  {
+    "step": 1,
+    "answer_token_cross_entropy": 4.185759544372559
+  },
+  {
+    "step": 2,
+    "answer_token_cross_entropy": 5.63258695602417
+  },
+  {
+    "step": 3,
+    "answer_token_cross_entropy": 4.224257469177246
+  },
+  {
+    "step": 4,
+    "answer_token_cross_entropy": 4.700547695159912
+  },
+  {
+    "step": 5,
+    "answer_token_cross_entropy": 5.306910037994385
+  },
+  {
+    "step": 6,
+    "answer_token_cross_entropy": 4.2717976570129395
+  },
+  {
+    "step": 7,
+    "answer_token_cross_entropy": 4.332620143890381
+  },
+  {
+    "step": 8,
+    "answer_token_cross_entropy": 3.9854249954223633
+  },
+  {
+    "step": 9,
+    "answer_token_cross_entropy": 2.625411033630371
+  },
+  {
+    "step": 10,
+    "answer_token_cross_entropy": 3.6739003658294678
+  },
+  {
+    "step": 11,
+    "answer_token_cross_entropy": 3.223419189453125
+  },
+  {
+    "step": 12,
+    "answer_token_cross_entropy": 2.0351343154907227
+  },
+  {
+    "step": 13,
+    "answer_token_cross_entropy": 2.5716567039489746
+  },
+  {
+    "step": 14,
+    "answer_token_cross_entropy": 2.096339702606201
+  },
+  {
+    "step": 15,
+    "answer_token_cross_entropy": 1.9071229696273804
+  },
+  {
+    "step": 16,
+    "answer_token_cross_entropy": 1.7763102054595947
+  },
+  {
+    "step": 17,
+    "answer_token_cross_entropy": 2.7730157375335693
+  },
+  {
+    "step": 18,
+    "answer_token_cross_entropy": 2.818232536315918
+  },
+  {
+    "step": 19,
+    "answer_token_cross_entropy": 1.7888847589492798
+  },
+  {
+    "step": 20,
+    "answer_token_cross_entropy": 2.1322906017303467
+  },
+  {
+    "step": 21,
+    "answer_token_cross_entropy": 1.9039779901504517
+  },
+  {
+    "step": 22,
+    "answer_token_cross_entropy": 1.6736491918563843
+  },
+  {
+    "step": 23,
+    "answer_token_cross_entropy": 1.761183500289917
+  },
+  {
+    "step": 24,
+    "answer_token_cross_entropy": 2.178391456604004
+  },
+  {
+    "step": 25,
+    "answer_token_cross_entropy": 2.7884061336517334
+  },
+  {
+    "step": 26,
+    "answer_token_cross_entropy": 2.0298969745635986
+  },
+  {
+    "step": 27,
+    "answer_token_cross_entropy": 1.3639105558395386
+  },
+  {
+    "step": 28,
+    "answer_token_cross_entropy": 1.3128503561019897
+  },
+  {
+    "step": 29,
+    "answer_token_cross_entropy": 1.7929185628890991
+  },
+  {
+    "step": 30,
+    "answer_token_cross_entropy": 1.3668274879455566
+  },
+  {
+    "step": 31,
+    "answer_token_cross_entropy": 2.173912763595581
+  },
+  {
+    "step": 32,
+    "answer_token_cross_entropy": 1.9336447715759277
+  },
+  {
+    "step": 33,
+    "answer_token_cross_entropy": 1.201595425605774
+  },
+  {
+    "step": 34,
+    "answer_token_cross_entropy": 0.6539024710655212
+  },
+  {
+    "step": 35,
+    "answer_token_cross_entropy": 1.2975314855575562
+  },
+  {
+    "step": 36,
+    "answer_token_cross_entropy": 1.5038962364196777
+  },
+  {
+    "step": 37,
+    "answer_token_cross_entropy": 1.203643560409546
+  },
+  {
+    "step": 38,
+    "answer_token_cross_entropy": 1.5735312700271606
+  },
+  {
+    "step": 39,
+    "answer_token_cross_entropy": 2.6104533672332764
+  },
+  {
+    "step": 40,
+    "answer_token_cross_entropy": 1.7949327230453491
+  },
+  {
+    "step": 41,
+    "answer_token_cross_entropy": 2.333716630935669
+  },
+  {
+    "step": 42,
+    "answer_token_cross_entropy": 1.0248727798461914
+  },
+  {
+    "step": 43,
+    "answer_token_cross_entropy": 2.4609804153442383
+  },
+  {
+    "step": 44,
+    "answer_token_cross_entropy": 0.9727267026901245
+  },
+  {
+    "step": 45,
+    "answer_token_cross_entropy": 0.9714826345443726
+  },
+  {
+    "step": 46,
+    "answer_token_cross_entropy": 1.1431775093078613
+  },
+  {
+    "step": 47,
+    "answer_token_cross_entropy": 2.0395195484161377
+  },
+  {
+    "step": 48,
+    "answer_token_cross_entropy": 1.7873117923736572
+  },
+  {
+    "step": 49,
+    "answer_token_cross_entropy": 0.9345843195915222
+  },
+  {
+    "step": 50,
+    "answer_token_cross_entropy": 2.709430456161499
+  },
+  {
+    "step": 51,
+    "answer_token_cross_entropy": 1.1152461767196655
+  },
+  {
+    "step": 52,
+    "answer_token_cross_entropy": 1.1850590705871582
+  },
+  {
+    "step": 53,
+    "answer_token_cross_entropy": 0.7977378368377686
+  },
+  {
+    "step": 54,
+    "answer_token_cross_entropy": 0.7682318687438965
+  },
+  {
+    "step": 55,
+    "answer_token_cross_entropy": 1.3190544843673706
+  },
+  {
+    "step": 56,
+    "answer_token_cross_entropy": 0.9400293827056885
+  },
+  {
+    "step": 57,
+    "answer_token_cross_entropy": 1.1263689994812012
+  },
+  {
+    "step": 58,
+    "answer_token_cross_entropy": 1.8976744413375854
+  },
+  {
+    "step": 59,
+    "answer_token_cross_entropy": 1.3878726959228516
+  },
+  {
+    "step": 60,
+    "answer_token_cross_entropy": 0.4656749367713928
+  },
+  {
+    "step": 61,
+    "answer_token_cross_entropy": 0.9543236494064331
+  },
+  {
+    "step": 62,
+    "answer_token_cross_entropy": 1.0606540441513062
+  },
+  {
+    "step": 63,
+    "answer_token_cross_entropy": 1.6809163093566895
+  },
+  {
+    "step": 64,
+    "answer_token_cross_entropy": 1.3401403427124023
+  },
+  {
+    "step": 65,
+    "answer_token_cross_entropy": 0.771047055721283
+  },
+  {
+    "step": 66,
+    "answer_token_cross_entropy": 1.0375685691833496
+  },
+  {
+    "step": 67,
+    "answer_token_cross_entropy": 3.1627416610717773
+  },
+  {
+    "step": 68,
+    "answer_token_cross_entropy": 2.2213172912597656
+  },
+  {
+    "step": 69,
+    "answer_token_cross_entropy": 0.4772298336029053
+  },
+  {
+    "step": 70,
+    "answer_token_cross_entropy": 1.0514500141143799
+  },
+  {
+    "step": 71,
+    "answer_token_cross_entropy": 2.0096728801727295
+  },
+  {
+    "step": 72,
+    "answer_token_cross_entropy": 0.5448957085609436
+  },
+  {
+    "step": 73,
+    "answer_token_cross_entropy": 1.557569980621338
+  },
+  {
+    "step": 74,
+    "answer_token_cross_entropy": 0.6404939293861389
+  },
+  {
+    "step": 75,
+    "answer_token_cross_entropy": 1.583374261856079
+  },
+  {
+    "step": 76,
+    "answer_token_cross_entropy": 0.7156722545623779
+  },
+  {
+    "step": 77,
+    "answer_token_cross_entropy": 1.0099610090255737
+  },
+  {
+    "step": 78,
+    "answer_token_cross_entropy": 1.8764533996582031
+  },
+  {
+    "step": 79,
+    "answer_token_cross_entropy": 1.2477991580963135
+  },
+  {
+    "step": 80,
+    "answer_token_cross_entropy": 0.3754987418651581
+  },
+  {
+    "step": 81,
+    "answer_token_cross_entropy": 0.5035934448242188
+  },
+  {
+    "step": 82,
+    "answer_token_cross_entropy": 1.3819931745529175
+  },
+  {
+    "step": 83,
+    "answer_token_cross_entropy": 0.9709087014198303
+  },
+  {
+    "step": 84,
+    "answer_token_cross_entropy": 1.1111414432525635
+  },
+  {
+    "step": 85,
+    "answer_token_cross_entropy": 1.5790975093841553
+  },
+  {
+    "step": 86,
+    "answer_token_cross_entropy": 0.5427447557449341
+  },
+  {
+    "step": 87,
+    "answer_token_cross_entropy": 1.1482819318771362
+  },
+  {
+    "step": 88,
+    "answer_token_cross_entropy": 1.9177266359329224
+  },
+  {
+    "step": 89,
+    "answer_token_cross_entropy": 1.0951294898986816
+  },
+  {
+    "step": 90,
+    "answer_token_cross_entropy": 0.9751288890838623
+  },
+  {
+    "step": 91,
+    "answer_token_cross_entropy": 0.9599255919456482
+  },
+  {
+    "step": 92,
+    "answer_token_cross_entropy": 1.1800096035003662
+  },
+  {
+    "step": 93,
+    "answer_token_cross_entropy": 0.7439603209495544
+  },
+  {
+    "step": 94,
+    "answer_token_cross_entropy": 1.8764071464538574
+  },
+  {
+    "step": 95,
+    "answer_token_cross_entropy": 0.7771381139755249
+  },
+  {
+    "step": 96,
+    "answer_token_cross_entropy": 1.4849121570587158
+  },
+  {
+    "step": 97,
+    "answer_token_cross_entropy": 0.7673929929733276
+  },
+  {
+    "step": 98,
+    "answer_token_cross_entropy": 1.6002280712127686
+  },
+  {
+    "step": 99,
+    "answer_token_cross_entropy": 1.3255071640014648
+  },
+  {
+    "step": 100,
+    "answer_token_cross_entropy": 1.452782392501831
+  },
+  {
+    "step": 101,
+    "answer_token_cross_entropy": 0.40500107407569885
+  },
+  {
+    "step": 102,
+    "answer_token_cross_entropy": 0.7988805174827576
+  },
+  {
+    "step": 103,
+    "answer_token_cross_entropy": 1.7270846366882324
+  },
+  {
+    "step": 104,
+    "answer_token_cross_entropy": 1.02373206615448
+  },
+  {
+    "step": 105,
+    "answer_token_cross_entropy": 1.3228224515914917
+  },
+  {
+    "step": 106,
+    "answer_token_cross_entropy": 1.2305787801742554
+  },
+  {
+    "step": 107,
+    "answer_token_cross_entropy": 0.5171972513198853
+  },
+  {
+    "step": 108,
+    "answer_token_cross_entropy": 1.1517993211746216
+  },
+  {
+    "step": 109,
+    "answer_token_cross_entropy": 1.0622308254241943
+  },
+  {
+    "step": 110,
+    "answer_token_cross_entropy": 1.2235753536224365
+  },
+  {
+    "step": 111,
+    "answer_token_cross_entropy": 0.9224837422370911
+  },
+  {
+    "step": 112,
+    "answer_token_cross_entropy": 1.6670830249786377
+  },
+  {
+    "step": 113,
+    "answer_token_cross_entropy": 0.9059349894523621
+  },
+  {
+    "step": 114,
+    "answer_token_cross_entropy": 1.5756250619888306
+  },
+  {
+    "step": 115,
+    "answer_token_cross_entropy": 0.5520809888839722
+  },
+  {
+    "step": 116,
+    "answer_token_cross_entropy": 2.034881830215454
+  },
+  {
+    "step": 117,
+    "answer_token_cross_entropy": 2.1728906631469727
+  },
+  {
+    "step": 118,
+    "answer_token_cross_entropy": 1.8111413717269897
+  },
+  {
+    "step": 119,
+    "answer_token_cross_entropy": 0.6063548922538757
+  },
+  {
+    "step": 120,
+    "answer_token_cross_entropy": 1.0485142469406128
+  },
+  {
+    "step": 121,
+    "answer_token_cross_entropy": 2.4123148918151855
+  },
+  {
+    "step": 122,
+    "answer_token_cross_entropy": 0.7832960486412048
+  },
+  {
+    "step": 123,
+    "answer_token_cross_entropy": 1.167543888092041
+  },
+  {
+    "step": 124,
+    "answer_token_cross_entropy": 0.8144023418426514
+  },
+  {
+    "step": 125,
+    "answer_token_cross_entropy": 1.7727394104003906
+  },
+  {
+    "step": 126,
+    "answer_token_cross_entropy": 1.4346295595169067
+  },
+  {
+    "step": 127,
+    "answer_token_cross_entropy": 2.008976459503174
+  },
+  {
+    "step": 128,
+    "answer_token_cross_entropy": 1.6304047107696533
+  },
+  {
+    "step": 129,
+    "answer_token_cross_entropy": 2.2128970623016357
+  },
+  {
+    "step": 130,
+    "answer_token_cross_entropy": 0.5630163550376892
+  },
+  {
+    "step": 131,
+    "answer_token_cross_entropy": 0.7630589604377747
+  },
+  {
+    "step": 132,
+    "answer_token_cross_entropy": 0.5706828832626343
+  },
+  {
+    "step": 133,
+    "answer_token_cross_entropy": 0.8360525965690613
+  },
+  {
+    "step": 134,
+    "answer_token_cross_entropy": 0.8610844016075134
+  },
+  {
+    "step": 135,
+    "answer_token_cross_entropy": 1.1803419589996338
+  },
+  {
+    "step": 136,
+    "answer_token_cross_entropy": 0.9379377961158752
+  },
+  {
+    "step": 137,
+    "answer_token_cross_entropy": 1.1322143077850342
+  },
+  {
+    "step": 138,
+    "answer_token_cross_entropy": 0.43016788363456726
+  },
+  {
+    "step": 139,
+    "answer_token_cross_entropy": 1.0356485843658447
+  },
+  {
+    "step": 140,
+    "answer_token_cross_entropy": 1.0477032661437988
+  },
+  {
+    "step": 141,
+    "answer_token_cross_entropy": 0.8744248747825623
+  },
+  {
+    "step": 142,
+    "answer_token_cross_entropy": 1.1682884693145752
+  },
+  {
+    "step": 143,
+    "answer_token_cross_entropy": 0.5883913636207581
+  },
+  {
+    "step": 144,
+    "answer_token_cross_entropy": 1.5806208848953247
+  },
+  {
+    "step": 145,
+    "answer_token_cross_entropy": 0.9002187848091125
+  },
+  {
+    "step": 146,
+    "answer_token_cross_entropy": 0.8497564792633057
+  },
+  {
+    "step": 147,
+    "answer_token_cross_entropy": 0.6003302335739136
+  },
+  {
+    "step": 148,
+    "answer_token_cross_entropy": 2.6827003955841064
+  },
+  {
+    "step": 149,
+    "answer_token_cross_entropy": 1.486477017402649
+  },
+  {
+    "step": 150,
+    "answer_token_cross_entropy": 1.1706527471542358
+  },
+  {
+    "step": 151,
+    "answer_token_cross_entropy": 0.8349915146827698
+  },
+  {
+    "step": 152,
+    "answer_token_cross_entropy": 2.26035475730896
+  },
+  {
+    "step": 153,
+    "answer_token_cross_entropy": 1.1265087127685547
+  },
+  {
+    "step": 154,
+    "answer_token_cross_entropy": 0.8302538394927979
+  },
+  {
+    "step": 155,
+    "answer_token_cross_entropy": 1.384469985961914
+  },
+  {
+    "step": 156,
+    "answer_token_cross_entropy": 0.4088769257068634
+  },
+  {
+    "step": 157,
+    "answer_token_cross_entropy": 1.0304062366485596
+  },
+  {
+    "step": 158,
+    "answer_token_cross_entropy": 1.1137351989746094
+  },
+  {
+    "step": 159,
+    "answer_token_cross_entropy": 1.0157710313796997
+  },
+  {
+    "step": 160,
+    "answer_token_cross_entropy": 1.3559331893920898
+  },
+  {
+    "step": 161,
+    "answer_token_cross_entropy": 0.6088622212409973
+  },
+  {
+    "step": 162,
+    "answer_token_cross_entropy": 0.7671968340873718
+  },
+  {
+    "step": 163,
+    "answer_token_cross_entropy": 1.4521219730377197
+  },
+  {
+    "step": 164,
+    "answer_token_cross_entropy": 0.6650514602661133
+  },
+  {
+    "step": 165,
+    "answer_token_cross_entropy": 0.8852709531784058
+  },
+  {
+    "step": 166,
+    "answer_token_cross_entropy": 1.235649585723877
+  },
+  {
+    "step": 167,
+    "answer_token_cross_entropy": 3.0291388034820557
+  },
+  {
+    "step": 168,
+    "answer_token_cross_entropy": 1.5066653490066528
+  },
+  {
+    "step": 169,
+    "answer_token_cross_entropy": 1.2648457288742065
+  },
+  {
+    "step": 170,
+    "answer_token_cross_entropy": 1.5875308513641357
+  },
+  {
+    "step": 171,
+    "answer_token_cross_entropy": 0.434397429227829
+  },
+  {
+    "step": 172,
+    "answer_token_cross_entropy": 1.6879243850708008
+  },
+  {
+    "step": 173,
+    "answer_token_cross_entropy": 1.9578394889831543
+  },
+  {
+    "step": 174,
+    "answer_token_cross_entropy": 0.8834928870201111
+  },
+  {
+    "step": 175,
+    "answer_token_cross_entropy": 0.6936240196228027
+  },
+  {
+    "step": 176,
+    "answer_token_cross_entropy": 2.119354009628296
+  },
+  {
+    "step": 177,
+    "answer_token_cross_entropy": 1.395254135131836
+  },
+  {
+    "step": 178,
+    "answer_token_cross_entropy": 0.7388161420822144
+  },
+  {
+    "step": 179,
+    "answer_token_cross_entropy": 1.1680604219436646
+  },
+  {
+    "step": 180,
+    "answer_token_cross_entropy": 0.8460992574691772
+  },
+  {
+    "step": 181,
+    "answer_token_cross_entropy": 1.1365998983383179
+  },
+  {
+    "step": 182,
+    "answer_token_cross_entropy": 0.4576314389705658
+  },
+  {
+    "step": 183,
+    "answer_token_cross_entropy": 0.7004484534263611
+  },
+  {
+    "step": 184,
+    "answer_token_cross_entropy": 1.0086473226547241
+  },
+  {
+    "step": 185,
+    "answer_token_cross_entropy": 1.7284666299819946
+  },
+  {
+    "step": 186,
+    "answer_token_cross_entropy": 0.992582380771637
+  },
+  {
+    "step": 187,
+    "answer_token_cross_entropy": 0.8838358521461487
+  },
+  {
+    "step": 188,
+    "answer_token_cross_entropy": 1.1443489789962769
+  },
+  {
+    "step": 189,
+    "answer_token_cross_entropy": 1.216709017753601
+  },
+  {
+    "step": 190,
+    "answer_token_cross_entropy": 0.5391977429389954
+  },
+  {
+    "step": 191,
+    "answer_token_cross_entropy": 1.3352218866348267
+  },
+  {
+    "step": 192,
+    "answer_token_cross_entropy": 0.9959523677825928
+  },
+  {
+    "step": 193,
+    "answer_token_cross_entropy": 0.541665256023407
+  },
+  {
+    "step": 194,
+    "answer_token_cross_entropy": 1.1314808130264282
+  },
+  {
+    "step": 195,
+    "answer_token_cross_entropy": 1.8541107177734375
+  },
+  {
+    "step": 196,
+    "answer_token_cross_entropy": 0.6580944657325745
+  },
+  {
+    "step": 197,
+    "answer_token_cross_entropy": 0.3219618499279022
+  },
+  {
+    "step": 198,
+    "answer_token_cross_entropy": 1.733371376991272
+  },
+  {
+    "step": 199,
+    "answer_token_cross_entropy": 2.171287775039673
+  },
+  {
+    "step": 200,
+    "answer_token_cross_entropy": 1.7631915807724
+  },
+  {
+    "step": 201,
+    "answer_token_cross_entropy": 0.9474729895591736
+  },
+  {
+    "step": 202,
+    "answer_token_cross_entropy": 0.8285577893257141
+  },
+  {
+    "step": 203,
+    "answer_token_cross_entropy": 1.2304222583770752
+  },
+  {
+    "step": 204,
+    "answer_token_cross_entropy": 0.8723677396774292
+  },
+  {
+    "step": 205,
+    "answer_token_cross_entropy": 0.4812948703765869
+  },
+  {
+    "step": 206,
+    "answer_token_cross_entropy": 0.9976787567138672
+  },
+  {
+    "step": 207,
+    "answer_token_cross_entropy": 1.3161005973815918
+  },
+  {
+    "step": 208,
+    "answer_token_cross_entropy": 0.8198162317276001
+  },
+  {
+    "step": 209,
+    "answer_token_cross_entropy": 0.764022171497345
+  },
+  {
+    "step": 210,
+    "answer_token_cross_entropy": 1.334270715713501
+  },
+  {
+    "step": 211,
+    "answer_token_cross_entropy": 0.28565847873687744
+  },
+  {
+    "step": 212,
+    "answer_token_cross_entropy": 2.2294037342071533
+  },
+  {
+    "step": 213,
+    "answer_token_cross_entropy": 0.724341630935669
+  },
+  {
+    "step": 214,
+    "answer_token_cross_entropy": 1.9074524641036987
+  },
+  {
+    "step": 215,
+    "answer_token_cross_entropy": 0.6903653144836426
+  },
+  {
+    "step": 216,
+    "answer_token_cross_entropy": 1.2170850038528442
+  },
+  {
+    "step": 217,
+    "answer_token_cross_entropy": 1.1147243976593018
+  },
+  {
+    "step": 218,
+    "answer_token_cross_entropy": 0.8642413020133972
+  },
+  {
+    "step": 219,
+    "answer_token_cross_entropy": 0.3843849003314972
+  },
+  {
+    "step": 220,
+    "answer_token_cross_entropy": 1.6193879842758179
+  },
+  {
+    "step": 221,
+    "answer_token_cross_entropy": 1.1057121753692627
+  },
+  {
+    "step": 222,
+    "answer_token_cross_entropy": 1.289582371711731
+  },
+  {
+    "step": 223,
+    "answer_token_cross_entropy": 1.1728286743164062
+  },
+  {
+    "step": 224,
+    "answer_token_cross_entropy": 0.4797760844230652
+  },
+  {
+    "step": 225,
+    "answer_token_cross_entropy": 0.2987414300441742
+  },
+  {
+    "step": 226,
+    "answer_token_cross_entropy": 0.6436482071876526
+  },
+  {
+    "step": 227,
+    "answer_token_cross_entropy": 0.6360850930213928
+  },
+  {
+    "step": 228,
+    "answer_token_cross_entropy": 0.5925527811050415
+  },
+  {
+    "step": 229,
+    "answer_token_cross_entropy": 1.1395447254180908
+  },
+  {
+    "step": 230,
+    "answer_token_cross_entropy": 1.543878436088562
+  },
+  {
+    "step": 231,
+    "answer_token_cross_entropy": 1.8505134582519531
+  },
+  {
+    "step": 232,
+    "answer_token_cross_entropy": 0.30513012409210205
+  },
+  {
+    "step": 233,
+    "answer_token_cross_entropy": 1.2009358406066895
+  },
+  {
+    "step": 234,
+    "answer_token_cross_entropy": 0.9178664088249207
+  },
+  {
+    "step": 235,
+    "answer_token_cross_entropy": 1.6511731147766113
+  },
+  {
+    "step": 236,
+    "answer_token_cross_entropy": 0.4382936656475067
+  },
+  {
+    "step": 237,
+    "answer_token_cross_entropy": 1.5511552095413208
+  },
+  {
+    "step": 238,
+    "answer_token_cross_entropy": 0.8876370191574097
+  },
+  {
+    "step": 239,
+    "answer_token_cross_entropy": 1.637020468711853
+  },
+  {
+    "step": 240,
+    "answer_token_cross_entropy": 0.4121992588043213
+  },
+  {
+    "step": 241,
+    "answer_token_cross_entropy": 1.2366409301757812
+  },
+  {
+    "step": 242,
+    "answer_token_cross_entropy": 1.0048601627349854
+  },
+  {
+    "step": 243,
+    "answer_token_cross_entropy": 1.4680761098861694
+  },
+  {
+    "step": 244,
+    "answer_token_cross_entropy": 0.7054888606071472
+  },
+  {
+    "step": 245,
+    "answer_token_cross_entropy": 0.6530845761299133
+  },
+  {
+    "step": 246,
+    "answer_token_cross_entropy": 0.4724365770816803
+  },
+  {
+    "step": 247,
+    "answer_token_cross_entropy": 1.991368055343628
+  },
+  {
+    "step": 248,
+    "answer_token_cross_entropy": 0.7450736165046692
+  },
+  {
+    "step": 249,
+    "answer_token_cross_entropy": 0.9924193024635315
+  },
+  {
+    "step": 250,
+    "answer_token_cross_entropy": 0.9406813979148865
+  },
+  {
+    "step": 251,
+    "answer_token_cross_entropy": 0.3457891345024109
+  },
+  {
+    "step": 252,
+    "answer_token_cross_entropy": 0.3458879292011261
+  },
+  {
+    "step": 253,
+    "answer_token_cross_entropy": 0.4511399567127228
+  },
+  {
+    "step": 254,
+    "answer_token_cross_entropy": 0.6745908856391907
+  },
+  {
+    "step": 255,
+    "answer_token_cross_entropy": 1.2235863208770752
+  },
+  {
+    "step": 256,
+    "answer_token_cross_entropy": 2.291910171508789
+  }
+]

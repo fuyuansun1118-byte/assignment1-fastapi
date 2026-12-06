@@ -4,7 +4,7 @@ import copy,json,random,time
 import torch
 from peft import get_peft_model_state_dict,set_peft_model_state_dict
 from .policy import (new_sft_model,load_two_adapters,load_tokenizer,make_prompt,
-                     rollout,response_logits,response_logprobs,MAX_RESPONSE)
+                     rollout,response_logits,response_logprobs,MAX_RESPONSE,MAX_PROMPT)
 from .data import prepare_data,sft_batch
 from .format_reward import terminal_reward,format_metrics,token_f1
 
@@ -130,7 +130,8 @@ def train_rl(base_dir,run_dir,steps=200,group_size=4,seed=43,lr=0.0002,kl_beta=0
             'steps':steps,'group_size':group_size,'max_new_tokens':MAX_RESPONSE,'learning_rate':lr,
             'kl_beta':kl_beta,'entropy_coefficient':0.001,'seed':seed,'training_examples':len(data),
             'on_policy_sampling':'temperature 1, full vocabulary, no forced tokens, dropout disabled',
-            'format_wrapping_at_inference':False,'elapsed_seconds':round(time.monotonic()-tick,2)}
+            'format_wrapping_at_inference':False,'prompt_template':make_prompt('{context}','{question}',True),
+            'max_prompt_tokens':MAX_PROMPT,'elapsed_seconds':round(time.monotonic()-tick,2)}
     (run/'rl_config.json').write_text(json.dumps(config,indent=2)+'\n')
     evaluation=json.loads((run/'data/evaluation.json').read_text())
     after=evaluate(model,tokenizer,evaluation,'rl')

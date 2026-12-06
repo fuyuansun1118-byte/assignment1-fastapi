@@ -1,0 +1,14 @@
+{
+  "algorithm": "REINFORCE with terminal shaped reward and leave-one-out baseline",
+  "steps": 200,
+  "group_size": 4,
+  "max_new_tokens": 24,
+  "learning_rate": 0.0002,
+  "kl_beta": 0.05,
+  "entropy_coefficient": 0.001,
+  "seed": 43,
+  "training_examples": 128,
+  "on_policy_sampling": "temperature 1, full vocabulary, no forced tokens, dropout disabled",
+  "format_wrapping_at_inference": false,
+  "elapsed_seconds": 645.04
+}

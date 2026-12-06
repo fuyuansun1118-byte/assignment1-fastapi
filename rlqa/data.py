@@ -20,9 +20,9 @@ def prepare_data(tokenizer,output_dir,sft_count=1024,rl_count=128,eval_count=32,
         records=[]
         for i in order:
             row=dataset[split][i]
-            prompt=make_prompt(row['context'],row['question'],format_instruction=True)
+            prompt='Give the answer enclosed in double quotation marks.\n'+make_prompt(row['context'],row['question'],False)
             # Select by complete prompt length, without using gold answer positions.
-            if len(tokenizer.encode(prompt,add_special_tokens=False))>MAX_PROMPT:continue
+            if len(tokenizer.encode(prompt,add_special_tokens=False))>128:continue
             answers=row['answers']['text']
             if not answers or len(tokenizer.encode(' '+answers[0],add_special_tokens=False))>MAX_RESPONSE-3:continue
             records.append({'id':row['id'],'context':row['context'],'question':row['question'],

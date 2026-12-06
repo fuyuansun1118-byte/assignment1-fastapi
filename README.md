@@ -29,8 +29,8 @@ No inference API, reward LLM or paid compute service is used.
 
 The CPU reference SFT subset contains 1024 SQuAD training examples. A disjoint
 128-example training subset supplies RL prompts. Evaluation uses 32 eligible
-examples from the official validation split. Complete format-instructed prompts
-must fit 128 GPT-2 tokens and answers at most 21 tokens. Examples are shuffled
+examples from the official validation split. The original pool-selection prompts
+fit 128 GPT-2 tokens; demonstrated inference/RL prompts fit 176 tokens and answers at most 21 tokens. Examples are shuffled
 with fixed seeds; no gold-answer-centered context cropping is used. This is a
 short-context subset evaluation, not a full SQuAD benchmark.
 
@@ -49,8 +49,9 @@ advantage. Loss uses a fixed-horizon constant scaling, a categorical KL penalty
 to the frozen SFT adapter and a small entropy bonus. Sampling is temperature 1
 with the full vocabulary: no top-k/p filtering, forced quote tokens or format
 logits constraints. Dropout is disabled for RL sampling and gradient scoring so
-both use the same policy distribution. All response actions, including EOS,
-contribute to the gradient; prompt tokens and post-EOS padding do not.
+both use the same policy distribution. All response-action log-probabilities, including EOS,
+contribute to the loss; prompt-token and post-EOS-padding log-probabilities are
+masked out. The prompt context still influences gradients through the response.
 
 The SFT reference adapter is never optimized during RL. Only the cloned RL LoRA
 adapter receives updates. Shared frozen GPT-2 weights save memory. Inference
@@ -93,3 +94,17 @@ https://mmerler.github.io/applied_genai_notebooks/Module%209/llm_code/ ;
 https://mmerler.github.io/applied_genai_notebooks/Module%2011/practical_rl_llm/ ;
 https://huggingface.co/openai-community/gpt2 ;
 https://huggingface.co/datasets/rajpurkar/squad .
+
+## Documented second attempt
+
+The initial 200-update run improved answer token F1 on its 32-example development
+subset but achieved 0/32 strict-format successes before and after RL. It is not
+counted as solving the formatting objective. Its full metrics and examples are
+archived under `reports/llm/attempt1/`, with source commit and workflow provenance.
+
+The next attempt adds one unrelated, context-based quoted-answer demonstration
+to the prompt and strengthens format/content rewards. This is natural prompt
+conditioning, not forced decoding or output wrapping. The SFT baseline and RL
+policy receive the **identical** demonstrated prompt. A fresh 32-example official
+validation subset excludes every initial-attempt evaluation ID. Only the RL
+adapter is retrained; the SQuAD SFT baseline is preserved unchanged.

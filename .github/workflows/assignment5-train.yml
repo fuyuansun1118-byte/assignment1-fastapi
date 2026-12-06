@@ -1,15 +1,5 @@
 name: Assignment 5 GPT-2 QA and RL training
 on:
-  push:
-    branches: [assignment5-rl-format]
-    paths:
-      - '.github/workflows/assignment5-train.yml'
-      - 'rlqa/**'
-      - 'train_llm.py'
-      - 'finalize_llm.py'
-      - 'prepare_llm.py'
-      - 'requirements-training.txt'
-      - 'models/llm_base_manifest.json'
   workflow_dispatch:
 jobs:
   train:

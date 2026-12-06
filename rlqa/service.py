@@ -20,7 +20,7 @@ class LLMService:
     def generate(self,context,question,adapter='rl',max_new_tokens=24,seed=42,sample=False):
         prompt=make_prompt(context,question,True)
         if len(self.tokenizer.encode(prompt,add_special_tokens=False))>MAX_PROMPT:
-            raise ValueError('The complete prompt must be at most 128 GPT-2 tokens; use a shorter context/question.')
+            raise ValueError(f'The complete prompt must be at most {MAX_PROMPT} GPT-2 tokens; use a shorter context/question.')
         with self.lock:
             self.model.set_adapter(adapter);self.model.eval()
             result=rollout(self.model,self.tokenizer,[prompt],seed,max_new_tokens,sample)

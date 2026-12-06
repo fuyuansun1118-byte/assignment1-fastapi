@@ -6,13 +6,15 @@ from peft import LoraConfig,PeftModel,get_peft_model
 
 BASE_ID='openai-community/gpt2'
 BASE_REVISION='607a30d783dfa663caf39e06633721c8d4cfcd7e'
-MAX_PROMPT=128
+MAX_PROMPT=176
 MAX_RESPONSE=24
 
 
 def make_prompt(context,question,format_instruction=False):
-    instruction='Give the answer enclosed in double quotation marks.\n' if format_instruction else ''
-    return instruction+f'Context: {context}\nQuestion: {question}\nAnswer:'
+    demonstration=('Answer every question using one quoted answer.\n'
+                   'Example:\nContext: The sky is blue.\nQuestion: What color is the sky?\nAnswer: "blue"\n\n') if format_instruction else ''
+    return demonstration+f'Context: {context}\nQuestion: {question}\nAnswer:'
+
 
 
 def load_tokenizer(base_dir):

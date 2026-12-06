@@ -34,10 +34,10 @@ def format_metrics(raw):
 def terminal_reward(raw,reference=''):
     m=format_metrics(raw);text=raw.strip()
     # Partial rewards give exploratory rollouts a learning signal before full success.
-    reward=float(m['starts_quote'])+float(m['ends_quote'])+2*float(m['format_valid'])
-    reward+=0.2*float('"' in text)
-    reward+=0.5*token_f1(m['body'],reference)
-    if not re.search(r'[A-Za-z0-9]',text):reward-=4
+    reward=2*float(m['starts_quote'])+2*float(m['ends_quote'])+4*float(m['format_valid'])
+    reward+=0.5*float('"' in text)
+    reward+=2.0*token_f1(m['body'],reference)
+    if not re.search(r'[A-Za-z0-9]',text):reward-=8
     words=normalize(m['body']).split()
     if len(words)>=3:
         reward-=0.5*(1-len(set(words))/len(words))

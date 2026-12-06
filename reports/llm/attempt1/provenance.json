@@ -1,0 +1,5 @@
+{
+  "training_workflow": "https://github.com/fuyuansun1118-byte/assignment1-fastapi/actions/runs/47374924399",
+  "source_commit": "cc5259736b25e7e213c9410289220715e6db787e",
+  "result": "Both strict-format counts were 0/32; not treated as meeting the format objective."
+}

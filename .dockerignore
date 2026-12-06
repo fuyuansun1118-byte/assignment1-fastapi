@@ -17,3 +17,5 @@ models/diffusion_samples
 runs/
 models/gpt2_base/
 reports/
+
+assignment5_artifacts/
