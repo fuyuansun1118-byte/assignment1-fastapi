@@ -1,0 +1,43 @@
+{
+  "base_model": "openai-community/gpt2",
+  "base_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "format": "One nonempty answer enclosed in a single pair of double quotation marks.",
+  "method": "SQuAD LoRA SFT followed by terminal-reward REINFORCE",
+  "adapter_sha256": {
+    "sft": "e9861f22e2d1e4e28cb3162564088d654b3c3cfd4be5c37d9c83ee67b74cf44e",
+    "rl": "761a2f73cd1171159fdbecc23da81a346685d685f13bb02663f2e513a1a99e2b"
+  },
+  "evaluation": {
+    "before": {
+      "adapter": "sft",
+      "examples": 32,
+      "decoding": "greedy, no top-k/p filtering or format constraints",
+      "format_valid_count": 1,
+      "format_rate": 0.03125,
+      "starts_quote_rate": 0.03125,
+      "ends_quote_rate": 0.03125,
+      "answer_token_f1": 0.48266369047619045
+    },
+    "after": {
+      "adapter": "rl",
+      "examples": 32,
+      "decoding": "greedy, no top-k/p filtering or format constraints",
+      "format_valid_count": 27,
+      "format_rate": 0.84375,
+      "starts_quote_rate": 0.84375,
+      "ends_quote_rate": 0.84375,
+      "answer_token_f1": 0.3713530722151412
+    }
+  },
+  "adapter_change_summary": {
+    "changed_tensors": 72,
+    "total_tensors": 72,
+    "l2_change": 3.7805268521133013
+  },
+  "provenance": {
+    "workflow_url": "https://github.com/fuyuansun1118-byte/assignment1-fastapi/actions/runs/47602220337",
+    "source_commit": "3519e0c8a4cb24b00ec0204524fce0d91d9b323d",
+    "attempt": 2,
+    "base_sft_workflow_url": "https://github.com/fuyuansun1118-byte/assignment1-fastapi/actions/runs/47374924399"
+  }
+}

@@ -1,0 +1,46 @@
+name: Assignment 5 final notebook and Docker verification
+on:
+  push:
+    branches: [assignment5-rl-format]
+    paths:
+      - '.github/workflows/assignment5-verify.yml'
+      - 'models/llm_metadata.json'
+      - 'models/llm_sft/**'
+      - 'models/llm_rl/**'
+      - 'make_assignment5_notebook.py'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      HF_HOME: ${{ github.workspace }}/.hf-cache
+      HF_HUB_DISABLE_XET: '1'
+      HF_HUB_DOWNLOAD_TIMEOUT: '120'
+      HF_HUB_ETAG_TIMEOUT: '60'
+      TOKENIZERS_PARALLELISM: 'false'
+      OMP_NUM_THREADS: '4'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-notebook.txt
+      - run: python prepare_llm.py --base-dir models/gpt2_base
+      - run: |
+          set -o pipefail
+          python -m pytest -q | tee Assignment5_Test_Results.txt
+      - run: docker build -t assignment5-fastapi .
+      - run: docker run -d --name rlqa-api -p 8000:80 assignment5-fastapi
+      - run: python verify_llm_http.py --output Assignment5_Docker_Verification.json
+      - run: python make_assignment5_notebook.py
+      - if: always()
+        run: docker logs rlqa-api
+      - uses: actions/upload-artifact@v4
+        with:
+          name: assignment5-final-deliverables
+          path: |
+            Assignment5.ipynb
+            Assignment5.html
+            Assignment5_Test_Results.txt
+            Assignment5_Docker_Verification.json

@@ -3,496 +3,500 @@
     "adapter": "rl",
     "examples": 32,
     "decoding": "greedy, no top-k/p filtering or format constraints",
-    "format_valid_count": 0,
-    "format_rate": 0.0,
-    "starts_quote_rate": 0.0,
-    "ends_quote_rate": 0.0,
-    "answer_token_f1": 0.5199404761904762
+    "format_valid_count": 27,
+    "format_rate": 0.84375,
+    "starts_quote_rate": 0.84375,
+    "ends_quote_rate": 0.84375,
+    "answer_token_f1": 0.3713530722151412
   },
   "examples": [
     {
-      "id": "56dde0379a695914005b9636",
-      "question": "What is the original meaning of the word Norman?",
-      "context": "The English name \"Normans\" comes from the French words Normans/Normanz, plural of Normant, modern French normand, which is itself borrowed from Old Low Franconian Nortmann \"Northman\" or directly from Old Norse Nor\u00f0ma\u00f0r, Latinized variously as Nortmannus, Normannus, or Nordmannus (recorded in Medieval Latin, 9th century) to mean \"Norseman, Viking\".",
+      "id": "572754dd708984140094dc3d",
+      "question": "How many people work for Kunskapsskolan schools?",
+      "context": "In Sweden, pupils are free to choose a private school and the private school gets paid the same amount as municipal schools. Over 10% of Swedish pupils were enrolled in private schools in 2008. Sweden is internationally known for this innovative school voucher model that provides Swedish pupils with the opportunity to choose the school they prefer. For instance, the biggest school chain, Kunskapsskolan (\u201cThe Knowledge School\u201d), offers 30 schools and a web-based environment, has 700 employees and teaches nearly 10,000 pupils. The Swedish system has been recommended to Barack Obama.",
       "references": [
-        "Viking",
-        "Norseman, Viking",
-        "Norseman, Viking"
+        "700",
+        "700",
+        "700"
       ],
-      "raw_output": " Old Low Franconian Nortmann",
+      "raw_output": " 10,000",
       "starts_quote": false,
       "ends_quote": false,
       "format_valid": false,
       "answer_token_f1": 0.0
     },
     {
-      "id": "5737a9afc3c5551400e51f64",
-      "question": "What is the law of thermodynamics associated with closed system heat exchange?",
-      "context": "The connection between macroscopic nonconservative forces and microscopic conservative forces is described by detailed treatment with statistical mechanics. In macroscopic closed systems, nonconservative forces act to change the internal energies of the system, and are often associated with the transfer of heat. According to the Second law of thermodynamics, nonconservative forces necessarily result in energy transformations within closed systems from ordered to more random conditions as entropy increases.",
-      "references": [
-        "Second",
-        "Second law of thermodynamics",
-        "Second law",
-        "Second"
-      ],
-      "raw_output": " entropy",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.0
-    },
-    {
-      "id": "57291f153f37b31900478046",
-      "question": "How much does petroleum account for of the national import bill?",
-      "context": "Kenya has proven deposits of oil in Turkana and the commercial viability was just discovered. Tullow Oil estimates Kenya's oil reserves to be around 10 billion barrels. Exploration is still continuing to determine if there are more reserves. Kenya currently imports all crude petroleum requirements. Kenya, east Africa's largest economy, has no strategic reserves and relies solely on oil marketers' 21-day oil reserves required under industry regulations. Petroleum accounts for 20% to 25% of the national import bill.",
-      "references": [
-        "r 20% to 25%",
-        "20% to 25%",
-        "20% to 25%"
-      ],
-      "raw_output": " 20% to 25%",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 1.0
-    },
-    {
-      "id": "56d723ad0d65d214001983b5",
-      "question": "Who is the play-by-play announcer for the game?",
-      "context": "Westwood One will carry the game throughout North America, with Kevin Harlan as play-by-play announcer, Boomer Esiason and Dan Fouts as color analysts, and James Lofton and Mark Malone as sideline reporters. Jim Gray will anchor the pre-game and halftime coverage.",
-      "references": [
-        "Kevin Harlan",
-        "Kevin Harlan",
-        "Kevin Harlan"
-      ],
-      "raw_output": " Boomer Esiason and Dan Fouts",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.0
-    },
-    {
-      "id": "57273d8bf1498d1400e8f4fe",
-      "question": "What are the three sectors of construction?",
-      "context": "In general, there are three sectors of construction: buildings, infrastructure and industrial. Building construction is usually further divided into residential and non-residential (commercial/institutional). Infrastructure is often called heavy/highway, heavy civil or heavy engineering. It includes large public works, dams, bridges, highways, water/wastewater and utility distribution. Industrial includes refineries, process chemical, power generation, mills and manufacturing plants. There are other ways to break the industry into sectors or markets.",
-      "references": [
-        "buildings, infrastructure and industrial",
-        "buildings, infrastructure and industrial",
-        "buildings, infrastructure and industrial"
-      ],
-      "raw_output": " buildings, infrastructure and industrial",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 1.0
-    },
-    {
-      "id": "56beb97c3aeaaa14008c92dc",
-      "question": "What team did Rivera play for in Super Bowl XX?",
-      "context": "With Rivera having been a linebacker with the Chicago Bears in Super Bowl XX, and Kubiak replacing Elway at the end of the Broncos' defeats in Super Bowls XXI and XXIV, this will be the first Super Bowl in which both head coaches played in the game themselves.",
-      "references": [
-        "Chicago Bears",
-        "the Chicago Bears",
-        "Bears"
-      ],
-      "raw_output": " Chicago Bears",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 1.0
-    },
-    {
-      "id": "56e0b94b7aa994140058e6b7",
-      "question": "When was Nikola Tesla born?",
-      "context": "Nikola Tesla (Serbian Cyrillic: \u041d\u0438\u043a\u043e\u043b\u0430 \u0422\u0435\u0441\u043b\u0430; 10 July 1856 \u2013 7 January 1943) was a Serbian American inventor, electrical engineer, mechanical engineer, physicist, and futurist best known for his contributions to the design of the modern alternating current (AC) electricity supply system.",
-      "references": [
-        "1856",
-        "10 July 1856",
-        "1856"
-      ],
-      "raw_output": " 7 January 1943",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.0
-    },
-    {
-      "id": "5728f7774b864d1900165130",
-      "question": "What molecules are recognized as foreign by the immune system?",
-      "context": "Both innate and adaptive immunity depend on the ability of the immune system to distinguish between self and non-self molecules. In immunology, self molecules are those components of an organism's body that can be distinguished from foreign substances by the immune system. Conversely, non-self molecules are those recognized as foreign molecules. One class of non-self molecules are called antigens (short for antibody generators) and are defined as substances that bind to specific immune receptors and elicit an immune response.",
-      "references": [
-        "non-self molecules",
-        "non-self",
-        "non-self molecules"
-      ],
-      "raw_output": " antigens",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.0
-    },
-    {
-      "id": "56e768ce37bdd419002c3f67",
-      "question": "Where has there been very well-known cases of teacher misconduct?",
-      "context": "In the United States especially, several high-profile cases such as Debra LaFave, Pamela Rogers, and Mary Kay Letourneau have caused increased scrutiny on teacher misconduct.",
-      "references": [
-        "United States",
-        "United States",
-        "United States"
-      ],
-      "raw_output": " in the United States",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.8
-    },
-    {
-      "id": "56e1b754cd28a01900c67abc",
-      "question": "Time and space are both examples of what type of resource?",
+      "id": "56e1b754cd28a01900c67ac0",
+      "question": "Decision tree is an example of what type of measure?",
       "context": "Analogous definitions can be made for space requirements. Although time and space are the most well-known complexity resources, any complexity measure can be viewed as a computational resource. Complexity measures are very generally defined by the Blum complexity axioms. Other complexity measures used in complexity theory include communication complexity, circuit complexity, and decision tree complexity.",
       "references": [
-        "complexity resources",
-        "complexity resources",
+        "Complexity measures",
+        "complexity measures",
         "complexity"
       ],
-      "raw_output": " computational",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.0
-    },
-    {
-      "id": "56d2051ce7d4791d00902609",
-      "question": "How much money did a 1/2 minute commercial cost?",
-      "context": "CBS broadcast Super Bowl 50 in the U.S., and charged an average of $5 million for a 30-second commercial during the game. The Super Bowl 50 halftime show was headlined by the British rock group Coldplay with special guest performers Beyonc\u00e9 and Bruno Mars, who headlined the Super Bowl XLVII and Super Bowl XLVIII halftime shows, respectively. It was the third-most watched U.S. broadcast ever.",
-      "references": [
-        "$5 million",
-        "$5 million",
-        "$5 million"
-      ],
-      "raw_output": " $5 million",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
+      "raw_output": " \"complexity\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
       "answer_token_f1": 1.0
     },
     {
-      "id": "56de52614396321400ee27fc",
-      "question": "What monastery did the Saint-Evroul monks establish in Italy?",
-      "context": "At Saint Evroul, a tradition of singing had developed and the choir achieved fame in Normandy. Under the Norman abbot Robert de Grantmesnil, several monks of Saint-Evroul fled to southern Italy, where they were patronised by Robert Guiscard and established a Latin monastery at Sant'Eufemia. There they continued the tradition of singing.",
-      "references": [
-        "Latin monastery at Sant'Eufemia.",
-        "a Latin monastery at Sant'Eufemia",
-        "Sant'Eufemia"
-      ],
-      "raw_output": " Sant'Eufemia",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 1.0
-    },
-    {
-      "id": "56e76b8337bdd419002c3f80",
-      "question": "Where was the 2000 study conducted?",
-      "context": "A 2000 study found that 42% of UK teachers experienced occupational stress, twice the figure for the average profession. A 2012 study found that teachers experienced double the rate of anxiety, depression, and stress than average workers.",
+      "id": "572649d8f1498d1400e8db36",
+      "question": "Which country is not badly hit by the embargo?",
+      "context": "Despite being relatively unaffected by the embargo, the UK nonetheless faced an oil crisis of its own - a series of strikes by coal miners and railroad workers over the winter of 1973\u201374 became a major factor in the change of government. Heath asked the British to heat only one room in their houses over the winter. The UK, Germany, Italy, Switzerland and Norway banned flying, driving and boating on Sundays. Sweden rationed gasoline and heating oil. The Netherlands imposed prison sentences for those who used more than their ration of electricity.",
       "references": [
         "UK",
         "UK",
+        "UK",
+        "the UK",
         "UK"
       ],
-      "raw_output": " UK",
+      "raw_output": " \"UK\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56f7f2e0aef2371900625cb0",
+      "question": "When did Martin Luther receive his Doctor of Theology?",
+      "context": "On 19 October 1512, he was awarded his Doctor of Theology and, on 21 October 1512, was received into the senate of the theological faculty of the University of Wittenberg, having been called to the position of Doctor in Bible. He spent the rest of his career in this position at the University of Wittenberg.",
+      "references": [
+        "19 October 1512",
+        "19 October 1512",
+        "1512"
+      ],
+      "raw_output": " \"19 October 1512\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "5725f39638643c19005acef9",
+      "question": "What types of recordings at Johnson Space Center were used to help restore the original tapes?",
+      "context": "With a budget of $230,000, the surviving original lunar broadcast data from Apollo 11 was compiled by Nafzger and assigned to Lowry Digital for restoration. The video was processed to remove random noise and camera shake without destroying historical legitimacy. The images were from tapes in Australia, the CBS News archive, and kinescope recordings made at Johnson Space Center. The restored video, remaining in black and white, contains conservative digital enhancements and did not include sound quality improvements.",
+      "references": [
+        "kinescope recordings",
+        "kinescope",
+        "kinescope recordings",
+        "kinescope"
+      ],
+      "raw_output": " \"black and white\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "571135b8a58dae1900cd6d0e",
+      "question": "What device is used to recycle the boiler water in most steam engines?",
+      "context": "The Rankine cycle and most practical steam engines have a water pump to recycle or top up the boiler water, so that they may be run continuously. Utility and industrial boilers commonly use multi-stage centrifugal pumps; however, other types are used. Another means of supplying lower-pressure boiler feed water is an injector, which uses a steam jet usually supplied from the boiler. Injectors became popular in the 1850s but are no longer widely used, except in applications such as steam locomotives.",
+      "references": [
+        "water pump",
+        "water pump",
+        "water pump"
+      ],
+      "raw_output": " \"steam jet\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "57269344f1498d1400e8e43f",
+      "question": "What ended the need for ABC to maintain interests in other countries?",
+      "context": "The idea was to create a network of wholly and partially owned channels, and affiliates to rebroadcast the network's programs. In 1959, this rerun activity was completed with program syndication, with ABC Films selling programs to networks not owned by ABC. The arrival of satellite television ended the need for ABC to hold interests in other countries; many governments also wanted to increase their independence and strengthen legislation to limit foreign ownership of broadcasting properties. As a result, ABC was forced to sell all of its interests in international networks, mainly in Japan and Latin America, in the 1970s.",
+      "references": [
+        "satellite television",
+        "The arrival of satellite television",
+        "satellite television"
+      ],
+      "raw_output": " \"Japan and Latin America\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "5726934f5951b619008f771f",
+      "question": "What did DFDS cite as the reasons it terminated operations?",
+      "context": "From Newcastle International Ferry Terminal, at North Shields, Danish DFDS Seaways run a service to IJmuiden (near Amsterdam). The DFDS ferry service to Gothenburg, Sweden, ceased at the end of October 2006 \u2013 the company cited high fuel prices and new competition from low-cost air services as the cause \u2013 and their service to Bergen and Stavanger, Norway was terminated late 2008. Since summer 2007, Thomson cruise lines have included Newcastle as a departure port on its Norwegian and Fjords cruise.",
+      "references": [
+        "high fuel prices and new competition from low-cost air services",
+        "high fuel prices and new competition",
+        "high fuel prices and new competition"
+      ],
+      "raw_output": " \"high fuel prices and new competition from low-cost air services as the cause\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.9090909090909091
+    },
+    {
+      "id": "5705fc3a52bb89140068976b",
+      "question": "Other than many sunny days, what characteristic is typical for the climate in souther California?",
+      "context": "Southern California contains a Mediterranean climate, with infrequent rain and many sunny days. Summers are hot and dry, while winters are a bit warm or mild and wet. Serious rain can occur unusually. In the summers, temperature ranges are 90-60's while as winters are 70-50's, usually all of Southern California have Mediterranean climate. But snow is very rare in the Southwest of the state, it occurs on the Southeast of the state.",
+      "references": [
+        "infrequent rain",
+        "infrequent rain",
+        "infrequent rain"
+      ],
+      "raw_output": " \"blue\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "570d391fb3d812140066d579",
+      "question": "What is the lowest recorded temperature in Victoria?",
+      "context": "The Victorian Alps in the northeast are the coldest part of Victoria. The Alps are part of the Great Dividing Range mountain system extending east-west through the centre of Victoria. Average temperatures are less than 9 \u00b0C (48 \u00b0F) in winter and below 0 \u00b0C (32 \u00b0F) in the highest parts of the ranges. The state's lowest minimum temperature of \u221211.7 \u00b0C (10.9 \u00b0F) was recorded at Omeo on 13 June 1965, and again at Falls Creek on 3 July 1970. Temperature extremes for the state are listed in the table below:",
+      "references": [
+        "\u221211.7 \u00b0C",
+        "\u221211.7 \u00b0C",
+        "\u221211.7 \u00b0C (10.9 \u00b0F)"
+      ],
+      "raw_output": " \"9.7 \u00b0C\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.5
+    },
+    {
+      "id": "5730a0778ab72b1400f9c60b",
+      "question": "What was thought to decide a person's behavior?",
+      "context": "The concept environmental determinism served as a moral justification for domination of certain territories and peoples. It was believed that a certain person's behaviours were determined by the environment in which they lived and thus validated their domination. For example, people living in tropical environments were seen as \"less civilized\" therefore justifying colonial control as a civilizing mission. Across the three waves of European colonialism (first in the Americas, second in Asia and lastly in Africa), environmental determinism was used to categorically place indigenous people in a racial hierarchy. This takes two forms, orientalism and tropicality.",
+      "references": [
+        "the environment in which they lived",
+        "environment in which they lived",
+        "environment",
+        "the environment in which they lived",
+        "environment"
+      ],
+      "raw_output": " \"blue\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "5733a2a9d058e614000b5f2c",
+      "question": "When is the Warsaw Gallery Weekend held?",
+      "context": "The 17th century Royal Ujazd\u00f3w Castle currently houses Centre for Contemporary Art, with some permanent and temporary exhibitions, concerts, shows and creative workshops. The Centre currently realizes about 500 projects a year. Zach\u0119ta National Gallery of Art, the oldest exhibition site in Warsaw, with a tradition stretching back to the mid-19th century organises exhibitions of modern art by Polish and international artists and promotes art in many other ways. Since 2011 Warsaw Gallery Weekend is held on last weekend of September.",
+      "references": [
+        "last weekend of September",
+        "last weekend of September",
+        "last weekend of September"
+      ],
+      "raw_output": " September",
+      "starts_quote": false,
+      "ends_quote": false,
+      "format_valid": false,
+      "answer_token_f1": 0.4
+    },
+    {
+      "id": "572fd1c4947a6a140053cd06",
+      "question": "When do members proceed to vote on whether they agree to the principles of the final bill?",
+      "context": "Stage 3 is the final stage of the bill and is considered at a meeting of the whole Parliament. This stage comprises two parts: consideration of amendments to the bill as a general debate, and a final vote on the bill. Opposition members can table \"wrecking amendments\" to the bill, designed to thwart further progress and take up parliamentary time, to cause the bill to fall without a final vote being taken. After a general debate on the final form of the bill, members proceed to vote at Decision Time on whether they agree to the general principles of the final bill.",
+      "references": [
+        "Decision Time",
+        "Decision Time",
+        "After a general debate on the final form of the bill"
+      ],
+      "raw_output": " Decision Time",
       "starts_quote": false,
       "ends_quote": false,
       "format_valid": false,
       "answer_token_f1": 1.0
     },
     {
-      "id": "56e76c6a00c9c71400d77111",
-      "question": "What might offering bonuses help reduce?",
-      "context": "There are several ways to mitigate the occupational hazards of teaching. Organizational interventions, like changing teachers' schedules, providing support networks and mentoring, changing the work environment, and offering promotions and bonuses, may be effective in helping to reduce occupational stress among teachers. Individual-level interventions, including stress-management training and counseling, are also used to relieve occupational stress among teachers.",
+      "id": "56e76abf37bdd419002c3f76",
+      "question": "What, when combined with a large workload, can contribute to occupational stress?",
+      "context": "Teachers face several occupational hazards in their line of work, including occupational stress, which can negatively impact teachers' mental and physical health, productivity, and students' performance. Stress can be caused by organizational change, relationships with students, fellow teachers, and administrative personnel, working environment, expectations to substitute, long hours with a heavy workload, and inspections. Teachers are also at high risk for occupational burnout.",
       "references": [
-        "occupational stress among teachers",
-        "occupational stress",
-        "occupational stress"
+        "long hours",
+        "organizational change, relationships with students, fellow teachers, and administrative personnel, working environment, expectations to substitute",
+        "organizational change, relationships with students, fellow teachers, and administrative personnel, working environment, expectations to substitute, long hours"
       ],
-      "raw_output": " promotions and bonuses",
+      "raw_output": " \"heavy workload\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "572691d7708984140094ca6f",
+      "question": "The V&A's youth outreach programme was a hallmark of whose directorship?",
+      "context": "In July 1973, as part of its outreach programme to young people, the V&A became the first museum in Britain to present a rock concert. The V&A presented a combined concert/lecture by British progressive folk-rock band Gryphon, who explored the lineage of mediaeval music and instrumentation and related how those contributed to contemporary music 500 years later. This innovative approach to bringing young people to museums was a hallmark of the directorship of Roy Strong and was subsequently emulated by some other British museums.",
+      "references": [
+        "Roy Strong",
+        "Roy Strong",
+        "Roy Strong"
+      ],
+      "raw_output": " \"Roy Strong and his band Gryphon\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.5
+    },
+    {
+      "id": "56e16182e3433e1400422e2a",
+      "question": "What is the term for a task that generally lends itself to being solved by a computer?",
+      "context": "Computational complexity theory is a branch of the theory of computation in theoretical computer science that focuses on classifying computational problems according to their inherent difficulty, and relating those classes to each other. A computational problem is understood to be a task that is in principle amenable to being solved by a computer, which is equivalent to stating that the problem may be solved by mechanical application of mathematical steps, such as an algorithm.",
+      "references": [
+        "computational problems",
+        "A computational problem",
+        "computational problem"
+      ],
+      "raw_output": " \"computer\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "57300200b2c2fd140056872b",
+      "question": "What is the English translation of tawhid?",
+      "context": "Maududi also believed that Muslim society could not be Islamic without Sharia, and Islam required the establishment of an Islamic state. This state should be a \"theo-democracy,\" based on the principles of: tawhid (unity of God), risala (prophethood) and khilafa (caliphate). Although Maududi talked about Islamic revolution, by \"revolution\" he meant not the violence or populist policies of the Iranian Revolution, but the gradual changing the hearts and minds of individuals from the top of society downward through an educational process or da'wah.",
+      "references": [
+        "unity of God",
+        "unity of God",
+        "unity of God"
+      ],
+      "raw_output": " \"theo-democracy\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "57108198b654c5140001f938",
+      "question": "What percentage of France's population is protestant today?",
+      "context": "Approximately one million Protestants in modern France represent some 2% of its population. Most are concentrated in Alsace in northeast France and the C\u00e9vennes mountain region in the south, who still regard themselves as Huguenots to this day.[citation needed] A diaspora of French Australians still considers itself Huguenot, even after centuries of exile. Long integrated into Australian society, it is encouraged by the Huguenot Society of Australia to embrace and conserve its cultural heritage, aided by the Society's genealogical research services.",
+      "references": [
+        "2%",
+        "2%",
+        "2%"
+      ],
+      "raw_output": " \"blue\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "56f8a6969e9bad19000a025f",
+      "question": "What should a Christian follow in his life?",
+      "context": "On the other hand, Luther also points out that the Ten Commandments \u2013 when considered not as God's condemning judgment but as an expression of his eternal will, that is, of the natural law \u2013 also positively teach how the Christian ought to live. This has traditionally been called the \"third use of the law.\" For Luther, also Christ's life, when understood as an example, is nothing more than an illustration of the Ten Commandments, which a Christian should follow in his or her vocations on a daily basis.",
+      "references": [
+        "Ten Commandments",
+        "Ten Commandments",
+        "his or her vocations on a daily basis"
+      ],
+      "raw_output": " \"the natural law\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "56beb7953aeaaa14008c92af",
+      "question": "How much time remained on the clock when the Broncos made the interception that clinched the AFC Championship Game?",
+      "context": "The Broncos defeated the Pittsburgh Steelers in the divisional round, 23\u201316, by scoring 11 points in the final three minutes of the game. They then beat the defending Super Bowl XLIX champion New England Patriots in the AFC Championship Game, 20\u201318, by intercepting a pass on New England's 2-point conversion attempt with 17 seconds left on the clock. Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games.",
+      "references": [
+        "17 seconds",
+        "17 seconds",
+        "17"
+      ],
+      "raw_output": " 23\u201316",
       "starts_quote": false,
       "ends_quote": false,
       "format_valid": false,
       "answer_token_f1": 0.0
     },
     {
-      "id": "5730a40f396df91900096235",
-      "question": "When was the British East India Company established?",
-      "context": "Britain's imperialist ambitions can be seen as early as the sixteenth century. In 1599 the British East India Company was established and was chartered by Queen Elizabeth in the following year. With the establishment of trading posts in India, the British were able to maintain strength relative to others empires such as the Portuguese who already had set up trading posts in India. In 1767 political activity caused exploitation of the East India Company causing the plundering of the local economy, almost bringing the company into bankruptcy.",
+      "id": "56d98c53dc89441400fdb548",
+      "question": "What performer lead the Super Bowl XLVIII halftime show?",
+      "context": "CBS broadcast Super Bowl 50 in the U.S., and charged an average of $5 million for a 30-second commercial during the game. The Super Bowl 50 halftime show was headlined by the British rock group Coldplay with special guest performers Beyonc\u00e9 and Bruno Mars, who headlined the Super Bowl XLVII and Super Bowl XLVIII halftime shows, respectively. It was the third-most watched U.S. broadcast ever.",
       "references": [
-        "1599",
-        "1599",
-        "1599",
-        "1599",
-        "1599"
+        "Bruno Mars",
+        "Coldplay",
+        "Coldplay"
       ],
-      "raw_output": " 1599",
+      "raw_output": " \"Beyonce and Bruno Mars\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.6666666666666666
+    },
+    {
+      "id": "5705fd8475f01819005e7843",
+      "question": "The region spans which mountains other than the Transverse ranges?",
+      "context": "Southern California consists of one of the more varied collections of geologic, topographic, and natural ecosystem landscapes in a diversity outnumbering other major regions in the state and country. The region spans from Pacific Ocean islands, shorelines, beaches, and coastal plains, through the Transverse and Peninsular Ranges with their peaks, into the large and small interior valleys, to the vast deserts of California.",
+      "references": [
+        "Peninsular",
+        "Peninsular Ranges",
+        "Peninsular Ranges"
+      ],
+      "raw_output": " \"mountains\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "56e0f019231d4119001ac470",
+      "question": "What position did Tesla hold in the American Institute of Electrical Engineers?",
+      "context": "Tesla served as a vice president of the American Institute of Electrical Engineers, the forerunner (along with the Institute of Radio Engineers) of the modern-day IEEE, from 1892 to 1894.",
+      "references": [
+        "vice president",
+        "vice president",
+        "vice president"
+      ],
+      "raw_output": " \"vice president\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 1.0
+    },
+    {
+      "id": "56f8bd509b226e1400dd0eed",
+      "question": "What does Mark U. Edwards claim as a possible cause of Luther's antisemitism?",
+      "context": "Some scholars, such as Mark U. Edwards in his book Luther's Last Battles: Politics and Polemics 1531\u201346 (1983), suggest that since Luther's increasingly antisemitic views developed during the years his health deteriorated, it is possible they were at least partly the product of a declining state of mind. Edwards also comments that Luther often deliberately used \"vulgarity and violence\" for effect, both in his writings condemning the Jews and in diatribes against \"Turks\" (Muslims) and Catholics.",
+      "references": [
+        "declining state of mind",
+        "a declining state of mind",
+        "health deteriorated"
+      ],
+      "raw_output": " \"vulgarity and violence\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "57264cc6dd62a815002e80e4",
+      "question": "Who wrote about the great pestilence in 1893?",
+      "context": "The historian Francis Aidan Gasquet wrote about the 'Great Pestilence' in 1893 and suggested that \"it would appear to be some form of the ordinary Eastern or bubonic plague\". He was able to adopt the epidemiology of the bubonic plague for the Black Death for the second edition in 1908, implicating rats and fleas in the process, and his interpretation was widely accepted for other ancient and medieval epidemics, such as the Justinian plague that was prevalent in the Eastern Roman Empire from 541 to 700 CE.",
+      "references": [
+        "Francis Aidan Gasquet",
+        "Francis Aidan Gasquet",
+        "Francis Aidan Gasquet"
+      ],
+      "raw_output": " \"the historian Francis Aidan Gasquet\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.8571428571428571
+    },
+    {
+      "id": "57302a3aa23a5019007fced0",
+      "question": "Where did support from governmental and religious groups come from?",
+      "context": "The Taliban were spawned by the thousands of madrasahs the Deobandi movement established for impoverished Afghan refugees and supported by governmental and religious groups in neighboring Pakistan. The Taliban differed from other Islamist movements to the point where they might be more properly described as Islamic fundamentalist or neofundamentalist, interested in spreading \"an idealized and systematized version of conservative tribal village customs\" under the label of Sharia to an entire country. Their ideology was also described as being influenced by Wahhabism, and the extremist jihadism of their guest Osama bin Laden.",
+      "references": [
+        "Pakistan",
+        "Pakistan",
+        "Pakistan"
+      ],
+      "raw_output": " \"Afghan refugees and supported by governmental and religious groups in neighboring Pakistan\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.15384615384615385
+    },
+    {
+      "id": "5711658e50c2381900b54ad9",
+      "question": "In what year was HMS Dreadnought launched?",
+      "context": "Land-based steam engines could exhaust much of their steam, as feed water was usually readily available. Prior to and during World War I, the expansion engine dominated marine applications where high vessel speed was not essential. It was however superseded by the British invention steam turbine where speed was required, for instance in warships, such as the dreadnought battleships, and ocean liners. HMS Dreadnought of 1905 was the first major warship to replace the proven technology of the reciprocating engine with the then-novel steam turbine.[citation needed]",
+      "references": [
+        "1905",
+        "1905",
+        "1905"
+      ],
+      "raw_output": " 1905",
       "starts_quote": false,
       "ends_quote": false,
       "format_valid": false,
       "answer_token_f1": 1.0
     },
     {
-      "id": "56d70d240d65d21400198328",
-      "question": "Where did the Broncos practice for the Super Bowl?",
-      "context": "The Panthers used the San Jose State practice facility and stayed at the San Jose Marriott. The Broncos practiced at Stanford University and stayed at the Santa Clara Marriott.",
-      "references": [
-        "Stanford University",
-        "at Stanford University",
-        "Stanford"
-      ],
-      "raw_output": " Stanford University",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 1.0
-    },
-    {
-      "id": "56e1b169cd28a01900c67a72",
-      "question": "What is an example of a machine model that deviates from a generally accepted multi-tape Turing machine?",
-      "context": "Many machine models different from the standard multi-tape Turing machines have been proposed in the literature, for example random access machines. Perhaps surprisingly, each of these models can be converted to another without providing any extra computational power. The time and memory consumption of these alternate models may vary. What all these models have in common is that the machines operate deterministically.",
-      "references": [
-        "random access machines",
-        "random access machines",
-        "random access machines"
-      ],
-      "raw_output": " random access machines",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 1.0
-    },
-    {
-      "id": "56dfaa047aa994140058dfc1",
-      "question": "what did tesla do at his old school in 1879?",
-      "context": "On 24 March 1879, Tesla was returned to Gospi\u0107 under police guard for not having a residence permit. On 17 April 1879, Milutin Tesla died at the age of 60 after contracting an unspecified illness (although some sources say that he died of a stroke). During that year, Tesla taught a large class of students in his old school, Higher Real Gymnasium, in Gospi\u0107.",
-      "references": [
-        "taught",
-        "Higher Real Gymnasium",
-        "taught a large class of students"
-      ],
-      "raw_output": " teach a large class of students",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.8000000000000002
-    },
-    {
-      "id": "56beae423aeaaa14008c91f4",
-      "question": "How many times was Cam Newton sacked?",
+      "id": "56d204ade7d4791d00902604",
+      "question": "How many tackles did Von Miller get during the game?",
       "context": "The Broncos took an early lead in Super Bowl 50 and never trailed. Newton was limited by Denver's defense, which sacked him seven times and forced him into three turnovers, including a fumble which they recovered for a touchdown. Denver linebacker Von Miller was named Super Bowl MVP, recording five solo tackles, 2\u00bd sacks, and two forced fumbles.",
       "references": [
-        "seven",
-        "seven",
-        "seven"
+        "5",
+        "five",
+        "five"
       ],
-      "raw_output": " seven times",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.6666666666666666
-    },
-    {
-      "id": "56f7e9caaef2371900625c5a",
-      "question": "In what year did Luther get his degree?",
-      "context": "In 1501, at the age of 19, he entered the University of Erfurt, which he later described as a beerhouse and whorehouse. He was made to wake at four every morning for what has been described as \"a day of rote learning and often wearying spiritual exercises.\" He received his master's degree in 1505.",
-      "references": [
-        "1505",
-        "1505",
-        "1505"
-      ],
-      "raw_output": " 1501",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
+      "raw_output": " \"three\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
       "answer_token_f1": 0.0
     },
     {
-      "id": "56d6edd00d65d21400198250",
-      "question": "Who is the commissioner of the NFL?",
-      "context": "In early 2012, NFL Commissioner Roger Goodell stated that the league planned to make the 50th Super Bowl \"spectacular\" and that it would be \"an important game for us as a league\".",
-      "references": [
-        "Roger Goodell",
-        "Roger Goodell",
-        "Goodell"
-      ],
-      "raw_output": " Roger Goodell",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 1.0
-    },
-    {
-      "id": "56bf23363aeaaa14008c9532",
-      "question": "What year did a Super Bowl play in the bay area around San Francisco, prior to Super Bowl 50?",
-      "context": "On May 21, 2013, NFL owners at their spring meetings in Boston voted and awarded the game to Levi's Stadium. The $1.2 billion stadium opened in 2014. It is the first Super Bowl held in the San Francisco Bay Area since Super Bowl XIX in 1985, and the first in California since Super Bowl XXXVII took place in San Diego in 2003.",
-      "references": [
-        "1985",
-        "1985",
-        "1985"
-      ],
-      "raw_output": " 2013",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.0
-    },
-    {
-      "id": "56beb86b3aeaaa14008c92be",
-      "question": "Who previously held the record for being the oldest quarterback to play in a Super Bowl?",
-      "context": "Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in a Super Bowl at age 39. The past record was held by John Elway, who led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive Vice President of Football Operations and General Manager.",
-      "references": [
-        "John Elway",
-        "John Elway",
-        "Elway",
-        "Elway"
-      ],
-      "raw_output": " Peyton Manning",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.0
-    },
-    {
-      "id": "56dfb0c8231d4119001abc84",
-      "question": "Where was the Continental Edison Company located? ",
-      "context": "In 1882, Tesla began working for the Continental Edison Company in France, designing and making improvements to electrical equipment. In June 1884, he relocated to New York City:57\u201360 where he was hired by Thomas Edison to work at his Edison Machine Works on Manhattan's lower east side. Tesla's work for Edison began with simple electrical engineering and quickly progressed to solving more difficult problems.",
-      "references": [
-        "France",
-        "in France",
-        "France"
-      ],
-      "raw_output": " New York City",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.0
-    },
-    {
-      "id": "5705e99452bb891400689689",
-      "question": "What country are all the counties in?",
-      "context": "Its counties of Los Angeles, Orange, San Diego, San Bernardino, and Riverside are the five most populous in the state and all are in the top 15 most populous counties in the United States.",
-      "references": [
-        "United States",
-        "the United States",
-        "Los Angeles"
-      ],
-      "raw_output": " United States",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 1.0
-    },
-    {
-      "id": "56f845dba6d7ea1400e1751c",
-      "question": "What is the prophecy in Daniel that interested Luther?",
-      "context": "In 1521 Luther dealt largely with prophecy, in which he broadened the foundations of the Reformation placing them on prophetic faith. His main interest was centered on the prophecy of the Little Horn in Daniel 8:9\u201312, 23\u201325. The antichrist of 2 Thessalonians 2 was identified as the power of the Papacy. So too was the Little Horn of Daniel 7, coming up among the divisions of Rome, explicitly applied.",
-      "references": [
-        "the Little Horn",
-        "Little Horn",
-        "Little Horn"
-      ],
-      "raw_output": " the Little Horn of Daniel 7",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.5714285714285715
-    },
-    {
-      "id": "5728510f4b864d1900164936",
-      "question": "Who is the university accredited by?",
-      "context": "The academic bodies of the University of Chicago consist of the College, four divisions of graduate research and seven professional schools. The university also contains a library system, the University of Chicago Press, the University of Chicago Laboratory Schools, and the University of Chicago Medical Center, and holds ties with a number of independent academic institutions, including Fermilab, Argonne National Laboratory, and the Marine Biological Laboratory. The university is accredited by The Higher Learning Commission.",
-      "references": [
-        "The Higher Learning Commission",
-        "The Higher Learning Commission",
-        "The Higher Learning Commission"
-      ],
-      "raw_output": " Fermilab",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.0
-    },
-    {
-      "id": "56e10d2dcd28a01900c674d9",
-      "question": "How much energy loss did he expect would occur?",
-      "context": "In 1935, in an annual birthday celebration interview, Tesla announced a method of transmitting mechanical energy with minimal loss over any terrestrial distance, a related new means of communication, and a method of accurately determining the location of underground mineral deposits.",
-      "references": [
-        "minimal",
-        "minimal",
-        "minimal"
-      ],
-      "raw_output": " minimal loss",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.6666666666666666
-    },
-    {
-      "id": "56beb86b3aeaaa14008c92c0",
-      "question": "What role does John Elway currently have in the Broncos franchise?",
-      "context": "Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in a Super Bowl at age 39. The past record was held by John Elway, who led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive Vice President of Football Operations and General Manager.",
-      "references": [
-        "Executive Vice President of Football Operations and General Manager",
-        "Executive Vice President of Football Operations and General Manager",
-        "Executive Vice President of Football Operations and General Manager.",
-        "Executive Vice President of Football Operations and General Manager."
-      ],
-      "raw_output": " Executive Vice President of Football Operations and General Manager",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 1.0
-    },
-    {
-      "id": "56f86d30a6d7ea1400e17607",
-      "question": "What group did Luther want to understand his works?",
+      "id": "56f86d30a6d7ea1400e17608",
+      "question": "Why did he want to make the language accessible to people?",
       "context": "Luther's translation used the variant of German spoken at the Saxon chancellery, intelligible to both northern and southern Germans. He intended his vigorous, direct language to make the Bible accessible to everyday Germans, \"for we are removing impediments and difficulties so that other people may read it without hindrance.\"",
       "references": [
-        "everyday Germans",
-        "everyday Germans",
-        "everyday Germans"
+        "read it without hindrance",
+        "may read it without hindrance",
+        "removing impediments and difficulties so that other people may read it without hindrance"
       ],
-      "raw_output": " northern and southern Germans",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.3333333333333333
+      "raw_output": " \"for we are removing impediments and difficulties so that other people may read it without hindrance.\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.896551724137931
     },
     {
-      "id": "57060cc352bb89140068980e",
-      "question": "Downtown Burbank is an example of what kind of district?",
-      "context": "Within the Los Angeles Area are the major business districts of Downtown Burbank, Downtown Santa Monica, Downtown Glendale and Downtown Long Beach. Los Angeles itself has many business districts including the Downtown Los Angeles central business district as well as those lining the Wilshire Boulevard Miracle Mile including Century City, Westwood and Warner Center in the San Fernando Valley.",
+      "id": "5730a40f396df91900096234",
+      "question": "When is the earliest Britain had an imperialist policy?",
+      "context": "Britain's imperialist ambitions can be seen as early as the sixteenth century. In 1599 the British East India Company was established and was chartered by Queen Elizabeth in the following year. With the establishment of trading posts in India, the British were able to maintain strength relative to others empires such as the Portuguese who already had set up trading posts in India. In 1767 political activity caused exploitation of the East India Company causing the plundering of the local economy, almost bringing the company into bankruptcy.",
       "references": [
-        "business",
-        "major business districts",
-        "major business"
+        "the sixteenth century",
+        "sixteenth century",
+        "sixteenth century",
+        "sixteenth century",
+        "sixteenth century"
       ],
-      "raw_output": " business districts",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
-      "answer_token_f1": 0.8
+      "raw_output": " \"the sixteenth century\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 1.0
     },
     {
-      "id": "5705fec152bb89140068977c",
-      "question": "What magnitude was the 1994 Northridge earthquake?",
-      "context": "Each year, the southern California area has about 10,000 earthquakes. Nearly all of them are so small that they are not felt. Only several hundred are greater than magnitude 3.0, and only about 15\u201320 are greater than magnitude 4.0. The magnitude 6.7 1994 Northridge earthquake was particularly destructive, causing a substantial number of deaths, injuries, and structural collapses. It caused the most property damage of any earthquake in U.S. history, estimated at over $20 billion.",
+      "id": "56d7261e0d65d214001983e4",
+      "question": "What did the next three drives result in?",
+      "context": "There would be no more scoring in the third quarter, but early in the fourth, the Broncos drove to the Panthers 41-yard line. On the next play, Ealy knocked the ball out of Manning's hand as he was winding up for a pass, and then recovered it for Carolina on the 50-yard line. A 16-yard reception by Devin Funchess and a 12-yard run by Stewart then set up Gano's 39-yard field goal, cutting the Panthers deficit to one score at 16\u201310. The next three drives of the game would end in punts.",
       "references": [
-        "6.7",
-        "6.7",
-        "6.7"
+        "punts.",
+        "punts",
+        "punts"
       ],
-      "raw_output": " magnitude 3.0",
-      "starts_quote": false,
-      "ends_quote": false,
-      "format_valid": false,
+      "raw_output": " \"goalies\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
+      "answer_token_f1": 0.0
+    },
+    {
+      "id": "5725d94bec44d21400f3d69d",
+      "question": "What was the dual mission AS-258 a combination of?",
+      "context": "In December 1966, the AS-205 mission was canceled, since the validation of the CSM would be accomplished on the 14-day first flight, and AS-205 would have been devoted to space experiments and contribute no new engineering knowledge about the spacecraft. Its Saturn IB was allocated to the dual mission, now redesignated AS-205/208 or AS-258, planned for August 1967. McDivitt, Scott and Schweickart were promoted to the prime AS-258 crew, and Schirra, Eisele and Cunningham were reassigned as the Apollo 1 backup crew.",
+      "references": [
+        "AS-205/208",
+        "AS-205/208",
+        "AS-205/208",
+        "AS-205/208",
+        "AS-205/208"
+      ],
+      "raw_output": " \"space experiments and contribute no new engineering knowledge about the spacecraft\"",
+      "starts_quote": true,
+      "ends_quote": true,
+      "format_valid": true,
       "answer_token_f1": 0.0
     }
   ]

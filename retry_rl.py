@@ -12,7 +12,8 @@ shutil.copytree('reports/llm/data',run/'data',dirs_exist_ok=True)
 for name in ['sft_config.json','sft_history.json']:shutil.copy2(Path('reports/llm')/name,run/name)
 tokenizer=load_tokenizer(base)
 original=json.loads((run/'data/evaluation.json').read_text())
-excluded={x['id'] for x in original}
+existing_manifest=json.loads((run/'data/manifest.json').read_text())
+excluded=set(existing_manifest.get('excluded_attempt1_evaluation_ids', [x['id'] for x in original]))
 validation=load_dataset('rajpurkar/squad',revision=DATA_REVISION,split='validation')
 order=list(range(len(validation)));random.Random(2027).shuffle(order)
 records=[]
@@ -28,7 +29,7 @@ assert len(records)==32
 (run/'data/evaluation.json').write_text(json.dumps(records,indent=2)+'\n')
 manifest=json.loads((run/'data/manifest.json').read_text())
 manifest['ids']['evaluation']=[x['id'] for x in records]
-manifest['training_selection']=manifest.pop('selection')
+if 'selection' in manifest:manifest['training_selection']=manifest.pop('selection')
 manifest['evaluation_seed']=2027
 manifest['excluded_attempt1_evaluation_ids']=sorted(excluded)
 manifest['evaluation_selection']='Fresh official validation records, no attempt-1 IDs, complete demonstrated prompt <=176 tokens; no gold-answer cropping.'

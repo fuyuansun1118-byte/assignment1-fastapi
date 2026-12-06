@@ -6,8 +6,7 @@ The selected format is a nonempty answer enclosed in exactly one pair of double
 quotation marks. The API returns raw model text; it never adds or repairs quotes.
 
 Work is isolated on `assignment5-rl-format`. No PR or merge is required, and
-previous assignment branches stay unchanged. Training and validation records
-will be added only after actual execution completes.
+previous assignment branches stay unchanged. Actual training and evaluation records are included under `reports/llm`.
 
 ## Reproduce
 
@@ -17,8 +16,8 @@ Python 3.12, CPU:
 pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-training.txt
 python prepare_llm.py --base-dir models/gpt2_base
 python train_llm.py sft --base-dir models/gpt2_base --run-dir runs/assignment5 --steps 256
-python train_llm.py rl --base-dir models/gpt2_base --run-dir runs/assignment5 --steps 200
-python finalize_llm.py --run-dir runs/assignment5
+python retry_rl.py
+python finalize_llm.py --run-dir runs/assignment5-retry
 ```
 
 The full public GPT-2 model is pinned to revision
@@ -108,3 +107,21 @@ conditioning, not forced decoding or output wrapping. The SFT baseline and RL
 policy receive the **identical** demonstrated prompt. A fresh 32-example official
 validation subset excludes every initial-attempt evaluation ID. Only the RL
 adapter is retrained; the SQuAD SFT baseline is preserved unchanged.
+
+## Actual final results
+
+Identical fresh 32-example validation subset and demonstrated prompts, greedy decoding:
+
+| Metric | SFT | RL |
+|---|---:|---:|
+| Strict format | 1/32 (3.13%) | 27/32 (84.38%) |
+| Answer token F1 | 48.27% | 37.14% |
+
+Formatting improves by 81.25 percentage points, while answer F1 decreases.
+This is a measured format/content tradeoff, not improved overall QA quality.
+All 72 LoRA parameter tensors changed; the frozen SFT adapter is retained.
+Training provenance: https://github.com/fuyuansun1118-byte/assignment1-fastapi/actions/runs/47602220337
+
+To reproduce the final RL stage from the shipped SFT adapter and frozen data, run
+`python retry_rl.py` then `python finalize_llm.py --run-dir runs/assignment5-retry`.
+The first SFT reconstruction command above is optional for rebuilding SFT.
